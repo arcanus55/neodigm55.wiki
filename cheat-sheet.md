@@ -20,8 +20,8 @@ Shake the current popup with JavaScript
 
 Open more than one popup in sequence in JavaScript
 
-`<script>\n
-function daisyChain( sId ){\n
+`<script>
+function daisyChain( sId ){
     neodigmSodaPop.close();
     setTimeout(function(){
         neodigmSodaPop.autoOpen( sId )
