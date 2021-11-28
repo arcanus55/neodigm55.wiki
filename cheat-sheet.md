@@ -2,6 +2,7 @@
 ## Neodigm 55 Usage Cheat-sheet
 
 > Neodigm 55 is an eclectic JavaScript UX micro-library. The lightweight components come together in a unique way that will make visiting your website playful and fun.
+> Neodigm 55 Popups are “declarative”. That means that you simply add a tag to your existing HTML. No JavaScript required. You can use JavaScript if you want however it's not necessary.
 
 ***
 Open a new popup with JavaScript
