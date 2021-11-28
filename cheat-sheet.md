@@ -8,12 +8,18 @@ Open a new popup with JavaScript
 `neodigmSodaPop.autoOpen('myPopup_id')`
 
 Close a popup with JavaScript
+***
+
 `neodigmSodaPop.close()`
 
 Shake the current popup with JavaScript
+***
+
 'neodigmSodaPop.shake()'
 
 Open more than one popup in sequence in JavaScript
+***
+
 `<script>
 function daisyChain( sId ){
     neodigmSodaPop.close();
