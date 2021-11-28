@@ -5,6 +5,7 @@
 
 ***
 Open a new popup with JavaScript
+***
 `neodigmSodaPop.autoOpen('myPopup_id')`
 
 Close a popup with JavaScript
