@@ -37,7 +37,7 @@ function daisyChain( sId ){
 </script>`
 
 
-## Turn on Marquee display with a Popup is opened
+## Turn on Marquee display when a Popup is opened
 
 `if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( neodigmMarquee.init )`
 
