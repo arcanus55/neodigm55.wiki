@@ -6,21 +6,22 @@
 > Neodigm 55 Popups are “declarative”. That means that you simply add a tag to your existing HTML. No JavaScript required. You can use JavaScript if you want however it's not necessary.
 
 ***
-Open a new popup with JavaScript
+## Open a new Popup with JavaScript
 
 `neodigmSodaPop.autoOpen('myPopup_id')`
 
-Close a popup with JavaScript
 
+## Close a Popup with JavaScript
 
 `neodigmSodaPop.close()`
 
-Shake the current popup with JavaScript
 
+## Shake the current Popup with JavaScript
 
 `neodigmSodaPop.shake()`
 
-Open more than one popup in sequence in JavaScript
+
+## Open more than one Popup in sequence in JavaScript
 
 `<script>
 function daisyChain( sId ){
