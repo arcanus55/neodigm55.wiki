@@ -21,6 +21,10 @@
 `neodigmSodaPop.shake()`
 
 
+## Open a new Popup and Shake with JavaScript
+
+`neodigmSodaPop.autoOpen('myPopup_id').shake()`
+
 ## Open more than one Popup in sequence in JavaScript
 
 `<script>
@@ -31,3 +35,13 @@ function daisyChain( sId ){
     },600)
 }
 </script>`
+
+
+## Turn on Marquee display with a Popup is opened
+
+`if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( neodigmMarquee.init )`
+
+
+## Fire a Google Analytics event when a Popup is opened
+
+`neodigmSodaPop.setOnAfterOpen( ()=>{ga('send', 'event', 'Video', 'play', 'cats.mp4');} )`
