@@ -39,7 +39,11 @@ function daisyChain( sId ){
 
 ## Turn on Marquee display when a Popup is opened
 
-`if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( neodigmMarquee.init )`
+`    setTimeout(function(){ if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( function(){
+        neodigmMetronome.init()
+        neodigmMarquee.init()
+        }
+        ) }, 4800)`
 
 
 ## Fire a Google Analytics event when a Popup is opened
