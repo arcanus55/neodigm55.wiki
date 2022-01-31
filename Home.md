@@ -1,5 +1,4 @@
 # Neodigm 55 [Easy JavaScript Popups](https://thescottkrause.com/emerging_tech/neodigm55_ux_library/)
-## Neodigm 55 Usage Cheat-sheet (Wiki)
 
 > Neodigm 55 is an eclectic JavaScript UX micro-library. The lightweight components come together in a unique way that will make your website playful and fun.
 
