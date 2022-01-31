@@ -8,26 +8,35 @@
 ***
 ## Open a new Popup with JavaScript
 
-`neodigmSodaPop.autoOpen('myPopup_id')`
+```
+neodigmSodaPop.autoOpen('myPopup_id')
+```
 
 
 ## Close a Popup with JavaScript
 
-`neodigmSodaPop.close()`
+```
+neodigmSodaPop.close()
+```
 
 
 ## Shake the current Popup with JavaScript
 
-`neodigmSodaPop.shake()`
+```
+neodigmSodaPop.shake()
+```
 
 
 ## Open a new Popup and Shake with JavaScript
 
-`neodigmSodaPop.autoOpen('myPopup_id').shake()`
+```
+neodigmSodaPop.autoOpen('myPopup_id').shake()
+```
+
 
 ## Turn on Marquee display when any Popup is opened
 
-`
+```
 window.addEventListener('DOMContentLoaded', ( ev ) => {
     setTimeout(function(){
         if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( function(){
@@ -36,7 +45,7 @@ window.addEventListener('DOMContentLoaded', ( ev ) => {
         })            
     }, 3200)
 });
-`
+```
 
 
 ## Fire a Google Analytics event when a Popup is opened
@@ -45,6 +54,7 @@ Configure Google Tab Manager events for the following dataLayer tags:
 * n55_gtm_dl_toast (Toast message)
 * n55_gtm_dl_pop_open (A Soda Pop opened)
 * n55_gtm_dl_pop_close (A Soda Pop Closed)
+
 
 ## Automatically open a popup when the URI contains the name of a popup
 
