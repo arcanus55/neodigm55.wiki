@@ -56,7 +56,7 @@ Configure Google Tab Manager events for the following dataLayer tags:
 * n55_gtm_dl_pop_close (A Soda Pop Closed)
 
 
-## Automatically open a popup when the URI contains the name of a popup
+## Automatically open a popup when the URI contains the id of a popup
 
 ```
 setTimeout(()=>{  //  autoOpen if in query string
