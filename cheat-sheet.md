@@ -48,11 +48,11 @@ Configure Google Tab Manager events for the following dataLayer tags:
 
 ## Automatically open a popup when the URI contains the name of a popup
 
-`setTimeout(()=>{  //  autoOpen if in query string
-    let autoOpenParm = new URLSearchParams( document.location.search )
-    autoOpenParm = autoOpenParm.get("autoOpen")
-    if( autoOpenParm && neodigmSodaPop ) {  // Callback by nameing convention
-        if (typeof window[autoOpenParm] === "function") neodigmSodaPop.setOnAfterOpen( window[autoOpenParm] )
-        neodigmSodaPop.autoOpen( autoOpenParm )
-    }
-},876)`
+`setTimeout(()=>{  //  autoOpen if in query string`
+    `let autoOpenParm = new URLSearchParams( document.location.search )`
+    `autoOpenParm = autoOpenParm.get("autoOpen")`
+    `if( autoOpenParm && neodigmSodaPop ) {  // Callback by nameing convention`
+        `if (typeof window[autoOpenParm] === "function") neodigmSodaPop.setOnAfterOpen( window[autoOpenParm] )`
+        `neodigmSodaPop.autoOpen( autoOpenParm )`
+    `}`
+`},876)`
