@@ -42,9 +42,9 @@ window.addEventListener('DOMContentLoaded', ( ev ) => {
 ## Fire a Google Analytics event when a Popup is opened
 
 Configure Google Tab Manager events for the following dataLayer tags:
-n55_gtm_dl_toast (Toast message)
-n55_gtm_dl_pop_open (A Soda Pop opened)
-n55_gtm_dl_pop_close (A Soda Pop Closed)
+* n55_gtm_dl_toast (Toast message)
+* n55_gtm_dl_pop_open (A Soda Pop opened)
+* n55_gtm_dl_pop_close (A Soda Pop Closed)
 
 ## Automatically open a popup when the URI contains the name of a popup
 
