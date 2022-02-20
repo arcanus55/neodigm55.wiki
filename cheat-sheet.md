@@ -71,6 +71,13 @@ setTimeout(()=>{  //  autoOpen if in query string
 },876)
 ```
 
+
+## Create a Toast message only if there are no current messages in the queue
+
+```
+if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
+```
+
 <p align="center">
   <a target="_blank" href="https://thescottkrause.com/emerging_tech/neodigm55_ux_library/">
     <img src="https://neodigm.github.io/brand_logo_graphic_design/fantastic/discerning/25.webp" title="Infographics, UX, PWA, Typescript, Svelte, ThreeJS, Vue, and WASM" alt="TypeScript ⚡ WASM ✨ Svelte">
