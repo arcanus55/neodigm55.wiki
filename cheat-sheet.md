@@ -66,7 +66,7 @@ Configure Google Tag Manager events for the following dataLayer tags:
 setTimeout(()=>{  //  autoOpen if in query string
     let autoOpenParm = new URLSearchParams( document.location.search )
     autoOpenParm = autoOpenParm.get("autoOpen")
-    if( autoOpenParm && neodigmSodaPop ) {  // Callback by nameing convention
+    if( autoOpenParm && neodigmSodaPop ) {  // Callback by naming convention
         if (typeof window[autoOpenParm] === "function") neodigmSodaPop.setOnAfterOpen( window[autoOpenParm] )
         neodigmSodaPop.autoOpen( autoOpenParm )
     }
