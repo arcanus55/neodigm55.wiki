@@ -79,6 +79,16 @@ setTimeout(()=>{  //  autoOpen if in query string
 if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 ```
 
+##When an Enchanted CTA button has a theme of disabled:
+
+* It will appear gray
+* It will not fire hover animation
+* it will not fire ambient animation
+* it will not be touchable (exclude)
+* it will not fire hover or click audio
+* it will not fire a declarative Soda Pop
+* it will not fire a declarative Toast
+
 <p align="center">
   <a target="_blank" href="https://thescottkrause.com/emerging_tech/neodigm55_ux_library/">
     <img src="https://neodigm.github.io/brand_logo_graphic_design/fantastic/discerning/25.webp" title="Infographics, UX, PWA, Typescript, Svelte, ThreeJS, Vue, and WASM" alt="TypeScript ⚡ WASM ✨ Svelte">
