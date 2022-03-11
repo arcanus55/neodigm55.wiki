@@ -79,7 +79,7 @@ setTimeout(()=>{  //  autoOpen if in query string
 if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 ```
 
-##When an Enchanted CTA button has a theme of disabled:
+## When an Enchanted CTA button has a theme of disabled:
 
 * It will appear gray
 * It will not fire hover animation
