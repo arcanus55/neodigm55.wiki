@@ -79,6 +79,16 @@ setTimeout(()=>{  //  autoOpen if in query string
 if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 ```
 
+## Play either an opening and closing sound when any Summary / Detail is toggled.
+
+```
+[ ... document.querySelectorAll("summary") ].forEach( ( eD )=>{  // Summary Detail open close sounds
+    eD.addEventListener("click", function( ev ){
+        neodigmWired4Sound.sound( ev.currentTarget.parentElement.hasAttribute( "open" ) ? 9 : 7 )
+    })
+})
+```
+
 ## When an Enchanted CTA button has a theme of disabled:
 
 * It will appear gray
