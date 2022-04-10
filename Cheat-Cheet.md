@@ -79,7 +79,7 @@ setTimeout(()=>{  //  autoOpen if in query string
 if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 ```
 
-## Play either an opening and closing sound when any Summary / Detail is toggled.
+## Play either an opening and closing sound when any Summary / Detail is toggled
 
 ```
 [ ... document.querySelectorAll("summary") ].forEach( ( eD )=>{  // Summary Detail open close sounds
