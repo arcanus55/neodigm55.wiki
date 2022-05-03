@@ -72,6 +72,15 @@ setTimeout(()=>{  //  autoOpen if in query string
 },876)
 ```
 
+## Display a Toast message when the user's mouse exits the page, as if to close the tab.
+
+```
+setTimeout(function(){
+  if( neodigmSodaPop ){
+      neodigmSodaPop.setOnBeforeUserExit( function(){ neodigmToast.q("Thanks for Vistiting|Bookmark, Star, and Install as PWA!", "info") } )
+  }
+}, 3e3)
+```
 
 ## Create a Toast message only if there are no current messages in the queue
 
