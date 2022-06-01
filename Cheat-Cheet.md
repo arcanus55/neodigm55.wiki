@@ -49,6 +49,22 @@ window.addEventListener('DOMContentLoaded', ( ev ) => {
 });
 ```
 
+## Display animated Claire canvas wipe-on when any Popup is opened and closed
+
+```
+window.addEventListener('DOMContentLoaded', (ev) => {
+    setTimeout(function(){
+        if( neodigmSodaPop && neodigmMarquee && neodigmEnchantedCTA ){
+            neodigmSodaPop.setOnAfterOpen( function(){
+                NeodigmClaire.showCanv('neodigm-sodapop').setTheme( ['brand','danger','info'] ).initCanvOn('neodigm-sodapop').waxOn('neodigm-sodapop')
+            });
+            neodigmSodaPop.setOnBeforeUserExit( function(){
+                neodigmToast.q("Thanks for Vistiting|Bookmark, Star, and Install as PWA!", "info")
+            } )
+        }
+    }, 3e3)
+});
+```
 
 ## Fire a Google Analytics event when a Popup is opened
 
