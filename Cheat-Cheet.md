@@ -58,6 +58,9 @@ window.addEventListener('DOMContentLoaded', (ev) => {
             neodigmSodaPop.setOnAfterOpen( function(){
                 NeodigmClaire.showCanv('neodigm-sodapop').setTheme( ['brand','danger','info'] ).initCanvOn('neodigm-sodapop').waxOn('neodigm-sodapop')
             });
+            neodigmSodaPop.setOnClose( function(){
+                NeodigmClaire.showCanv('neodigm-sodapop').initCanvOff('neodigm-sodapop').waxOff('neodigm-sodapop')
+            });
             neodigmSodaPop.setOnBeforeUserExit( function(){
                 neodigmToast.q("Thanks for Vistiting|Bookmark, Star, and Install as PWA!", "info")
             } )
