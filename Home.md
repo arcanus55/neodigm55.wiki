@@ -2,7 +2,7 @@
 
 > Neodigm 55 is an eclectic JavaScript UX micro-library. The lightweight components come together in a unique way that will make your website playful and fun.
 
-> The [CheatSheet](https://github.com/arcanus55/neodigm55/wiki/cheat-sheet) is like a cook-book of solutions to commonly asked questions. We try to keep this document up-to-date.
+> The [CheatSheet](https://github.com/arcanus55/neodigm55/wiki/Cheat-Cheet) is like a cook-book of solutions to commonly asked questions. We try to keep this document up-to-date.
 
 > Neodigm 55 Popups are “declarative”. That means that you simply add a tag to your existing HTML. No JavaScript required. You can use JavaScript if you want however it's not necessary. See [CodePen](https://codepen.io/neodigm24/pen/oNGqzyO).
 
