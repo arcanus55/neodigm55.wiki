@@ -10,7 +10,7 @@
 | data-n55-sodapop-modal="true" ||||
 | data-n55-sodapop-size="medium" ||||
 
-|   |   |   |   |   |
+| x |   |   |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
