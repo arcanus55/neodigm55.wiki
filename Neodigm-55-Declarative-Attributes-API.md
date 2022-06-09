@@ -15,6 +15,6 @@
 | Attribute | Options | JavaScript | Comment |
 |-----------|---------|------------|---------|
 | data-n55-claire-theme| string \| array \| inherit \| random | NeodigmClaire.setTheme( option ) | The ARRAY option will choose one of the provided themes at random, however the RANDOM option will display one from ALL available themes (except disabled). |
-| data-n55-claire-scene | circles \| rectangles \| gears \| stars | NeodigmClaire.doWaxOff( DOM Query, option, opacity ) | WaxOn will progressively EXPOSE the underlying content of one or more elements with a generative opaque animation. |
+| data-n55-claire-scene | circle \| square \| gear \| star | NeodigmClaire.doWaxOff( DOM Query, theme, scene, opacity ) | WaxOn will progressively EXPOSE the underlying content of one or more elements with a generative opaque animation. |
 | data-n55-claire-click | DOM Query | NA ||
 | data-n55-claire-hover | DOM Query | NA ||
