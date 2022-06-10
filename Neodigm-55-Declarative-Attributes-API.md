@@ -9,6 +9,7 @@
 | data-n55-claire-open | circle \| rectangle \| gear \| star, Opacity | NeodigmClaire.doWaxOn( DOM query, theme, scene, opacity ) | WaxOn will progressively EXPOSE the underlying content of one or more elements with a generative opaque animation. |
 | data-n55-sodapop-modal | true \| false | NA | A modal dialog popup cannot be closed until the neodigmSodaPop.close() function is called. |
 | data-n55-sodapop-size | small \| medium \| large | NA ||
+| data-n55-sodapop-fullscreen | true \| false | NA |When this popup is opened the browser will become full-screen.|
 
 ### Neodigm Enchanted CTA (NeodigmEnchantedCTA)
 
