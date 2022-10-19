@@ -1,6 +1,37 @@
 The Neodigm PWA component provides a smooth experience for installing your app. Simply implement the following code and your website will automatically prompt for installation.
 
 ***
+## MANIFEST.JSON - IN ROOT FOLDER
+
+```
+{
+    "name": "Neodigm 55 ⚡ Chicago",
+    "short_name": "Neodigm",
+    "start_url": "./index.html",
+    "icons": [
+        {
+            "src": "/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/android-chrome-256x256.png",
+            "sizes": "256x256",
+            "type": "image/png"
+        },
+        {
+            "src": "/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "theme_color": "#edba08",
+    "background_color": "#d3cdb4",
+    "display": "standalone"
+}
+```
+
+***
 ## INLINE JAVASCRIPT NEAR THE TOP OF YOUR PAGE
 ```
 <script>
