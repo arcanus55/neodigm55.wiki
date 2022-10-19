@@ -118,7 +118,7 @@ console.log("Arcanus 55 ~ Neodigm 55 ~ SW v2.3 | " + workbox.LOG_LEVEL );
             rel="noopener" tabindex="0" aria-haspopup="true"
             data-n55-enchanted-cta
             onclick="neodigmSodaPop.close(); neodigmPWA.install()"
-            data-n55-enchanted-cta-alt="Install App|Add to Home Screen"
+            data-n55-enchanted-cta-alt="Install Web App|Add to Home Screen"
             data-n55-enchanted-cta-ambient="emit"
             data-n55-enchanted-cta-dont-touch="false"
             data-n55-enchanted-cta-shape-off="false"
@@ -138,7 +138,7 @@ console.log("Arcanus 55 ~ Neodigm 55 ~ SW v2.3 | " + workbox.LOG_LEVEL );
             data-n55-enchanted-cta-shape-off="false"
             data-n55-enchanted-cta-size="medium"
             data-n55-flash-theme="marcom"
-            data-n55-theme="primary"
+            data-n55-theme="night"
             data-n55-toast="You can install later ...|Install from the Omnibox"
             data-n55-wired4sound-click="7"
             ><span data-n55-wired4sound-mouseover="3">Cancel</span><span>Maybe Later</span>
