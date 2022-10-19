@@ -1,7 +1,8 @@
 The Neodigm PWA component provides a smooth experience for installing your app. Simply implement the following code and your website will automatically prompt for installation.
 
-INLINE JAVASCRIPT NEAR THE TOP OF YOUR PAGE
-
+***
+## INLINE JAVASCRIPT NEAR THE TOP OF YOUR PAGE
+```
 <script>
     if ("serviceWorker" in navigator) {
         window.addEventListener("load", () => {
@@ -17,11 +18,17 @@ INLINE JAVASCRIPT NEAR THE TOP OF YOUR PAGE
         }, 4800)
     })
 </script>
+```
 
-SERVICE WORKER IN THE ROOT DIRECTORY
+***
+## SERVICE WORKER IN THE ROOT DIRECTORY
+```
+10 GOTO 10
+```
 
-TEMPLATE, ON EVERY PAGE OF YOUR SITE
-
+***
+## TEMPLATE, ON EVERY PAGE OF YOUR SITE
+```
 <template id="js-pup-n55-pwa" data-n55-sodapop-modal="true" data-n55-sodapop-size="small" data-n55-sodapop-fullscreen="false">
     <article class="rev-artc h-center" style="padding: 12px;">
         <div>
@@ -72,3 +79,4 @@ TEMPLATE, ON EVERY PAGE OF YOUR SITE
         </div>
     </article>
 </template>
+```
