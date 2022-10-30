@@ -90,6 +90,21 @@ setTimeout(()=>{  //  autoOpen if in query string
     }
 },876)
 ```
+## Display a timer representing the duration that the popup has been open
+
+```
+neodigmSodaPop.setOnAfterOpen( function(){
+    neodigmSodaPop.tsOpen = Date.now()
+    setInterval(function(){
+        let nSecs = (Date.now() - neodigmSodaPop.tsOpen) / 1000
+        let nMins = Math.floor( nSecs / 60 )
+        let nMinSecs = Math.floor( nSecs - (nMins * 60) )
+        let elFB = document.querySelector("#js-precache-h3-fb")
+        neodigmSodaPop.tsOpenText = nMins + " min " + nMinSecs + " sec "
+        if( elFB ) elFB.textContent = neodigmSodaPop.tsOpenText
+    }, 1000)                
+})
+```
 
 ## Display a Toast message when the user's mouse exits the page, as if to close the tab.
 
