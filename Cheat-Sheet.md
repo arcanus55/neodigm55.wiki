@@ -28,6 +28,12 @@ neodigmSodaPop.close()
 neodigmSodaPop.shake()
 ```
 
+## Turn up volume, play a sound then turn it back down.
+
+```
+if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
+```
+
 
 ## Open a new Popup and Shake with JavaScript
 
