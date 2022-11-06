@@ -93,7 +93,7 @@ setTimeout(()=>{  //  autoOpen if in query string
     if( autoOpenParm && neodigmSodaPop ) {  // Callback by naming convention
         if (typeof window[autoOpenParm] === "function") neodigmSodaPop.setOnAfterOpen( window[autoOpenParm] )
         neodigmSodaPop.autoOpen( autoOpenParm )
-    }. //. Note: Cannot open in fullscreen mode when opened via URL param
+    } // Note: Cannot open in fullscreen mode when opened via URL param
 },876)
 ```
 ## Display a timer representing the duration that the popup has been open
