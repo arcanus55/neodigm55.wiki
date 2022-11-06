@@ -90,9 +90,10 @@ Configure Google Tag Manager events for the following dataLayer tags:
 setTimeout(()=>{  //  autoOpen if in query string
     let autoOpenParm = new URLSearchParams( document.location.search )
     autoOpenParm = autoOpenParm.get("autoOpen")
-    if( autoOpenParm && neodigmSodaPop ) {  // Callback by naming convention
-        if (typeof window[autoOpenParm] === "function") neodigmSodaPop.setOnAfterOpen( window[autoOpenParm] )
+    if( autoOpenParm && neodigmSodaPop ) {
         neodigmSodaPop.autoOpen( autoOpenParm )
+        autoOpenParm = autoOpenParm + "_cb"  // Callback by append naming convention
+        if(typeof window[ autoOpenParm ] === "function") neodigmSodaPop.setOnAfterOpen( window[ autoOpenParm ] )
     } // Note: Cannot open in fullscreen mode when opened via URL param
 },876)
 ```
