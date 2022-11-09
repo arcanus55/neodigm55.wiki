@@ -42,7 +42,7 @@ neodigmSodaPop.autoOpen('myPopup_id').shake()
 ```
 
 
-## Turn on Marquee display when any Popup is opened
+## Turn on Marquee display when ANY Popup is opened
 
 ```
 window.addEventListener('DOMContentLoaded', ( ev ) => {
@@ -53,6 +53,19 @@ window.addEventListener('DOMContentLoaded', ( ev ) => {
         })            
     }, 3200)
 });
+```
+
+## Turn on Marquee display when a **particular (myPopupId)** Popup is opened
+
+```
+window.addEventListener('DOMContentLoaded', ( ev ) => {
+    setTimeout(function(){
+        if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( function(){
+            neodigmMetronome.init()
+            neodigmMarquee.init()
+        }, "myPopupId")            
+    }, 3200)
+});  // Note the DEFAULT function will also fire (after this function)
 ```
 
 ## Display animated Claire canvas wipe-on when any Popup is opened and closed
