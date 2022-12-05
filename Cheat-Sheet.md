@@ -28,19 +28,17 @@ neodigmSodaPop.close()
 neodigmSodaPop.shake()
 ```
 
-## Turn up volume, play a sound then turn it back down.
+## Turn up volume, play a sound then turn it back down
 
 ```
 if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
 ```
-
 
 ## Open a new Popup and Shake with JavaScript
 
 ```
 neodigmSodaPop.autoOpen('myPopup_id').shake()
 ```
-
 
 ## Turn on Marquee display when ANY Popup is opened
 
@@ -126,7 +124,7 @@ neodigmSodaPop.setOnAfterOpen( function(){
 })
 ```
 
-## Display a Toast message when the user's mouse exits the page, as if to close the tab.
+## Display a Toast message when the user's mouse exits the page, as if to close the tab
 
 ```
 setTimeout(function(){
@@ -152,7 +150,7 @@ if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 })
 ```
 
-## Basic Marquee template with declarative navigation.
+## Basic Marquee template with declarative navigation
 
 ```
  <neodigm-carousel id="js-carousel-inpup">
