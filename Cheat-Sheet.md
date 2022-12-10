@@ -150,7 +150,7 @@ if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 })
 ```
 
-## Basic Marquee template with declarative navigation
+## Basic Carousel template with declarative navigation
 
 ```
  <neodigm-carousel id="js-carousel-inpup">
