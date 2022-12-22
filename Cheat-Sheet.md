@@ -176,6 +176,22 @@ if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
  </neodigm-carousel>
 ```
 
+## Add a Material Design icon (neodigm-icon) to an Enchanted CTA instance
+
+```
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,300,0,0" />
+```
+
+```
+<a id="js-nav-roic-3" href="#"
+onclick='neodigmCarousel.nav({"id": "js-caro-roic", "nav": "prev"})'
+data-n55-enchanted-cta data-n55-enchanted-cta-dont-touch="true"
+data-n55-enchanted-cta-shape-off="true" data-n55-enchanted-cta-hover-an="true"
+data-n55-enchanted-cta-size="medium" data-n55-theme="night"
+><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Back</span><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Previous Page</span>
+</a>
+```
+
 ## When an Enchanted CTA button has a theme of disabled:
 
 * It will appear gray
