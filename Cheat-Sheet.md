@@ -192,6 +192,31 @@ data-n55-enchanted-cta-size="medium" data-n55-theme="night"
 </a>
 ```
 
+## Add a Powered by Neodigm 55 button to advocate websites.
+
+```
+<a id="js-powered-by--xsm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
+target="_blank" rel="noopener" tabindex="0" aria-haspopup="true"
+data-n55-enchanted-cta-hover-an="true"
+data-n55-enchanted-cta
+data-n55-enchanted-cta-ambient="emit"
+data-n55-enchanted-cta-dont-touch="true"
+data-n55-enchanted-cta-shape-off="false"
+data-n55-enchanted-cta-size="xsmall"
+data-n55-flash-theme="marcom"
+data-n55-theme="night"
+data-n55-toast="Powered by Neodigm ✨ 55"
+data-n55-wired4sound-click="7"
+><span data-n55-wired4sound-mouseover="3">Powered by Neodigm ✨ 55</span>
+<span>
+    <neodigm-marquee data-n55-marquee-text="  Neodigm 55 is different. It's an eclectic UX micro-library.  The lightweight components come together in a unique way that makes your website playful, fun, and bounceproof.  "
+    data-n55-flash-theme="party"
+    data-n55-wired4sound-click="5" data-n55-wired4sound-mouseover="3"
+    data-n55-marquee-size="xsmall" data-n55-marquee-direction="false"><pre data-n55-theme="party"></pre></neodigm-marquee>
+</span>
+</a>
+```
+
 ## When an Enchanted CTA button has a theme of disabled:
 
 * It will appear gray
