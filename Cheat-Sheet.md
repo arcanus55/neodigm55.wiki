@@ -1,11 +1,11 @@
 # Neodigm 55 [Easy JavaScript Popups](https://thescottkrause.com/emerging_tech/neodigm55_ux_library/)
 ## Neodigm 55 Usage Cheat-sheet (Wiki)
 
-> Neodigm 55 is an eclectic JavaScript UX micro-library. The lightweight components come together in a unique way that will make your website playful and fun.
+> Neodigm 55 is an eclectic JavaScript UX micro-library. The lightweight components come together in a unique way that will make your website playful, fun, and bounceproof.
 
 > This CheatSheet is like a cook-book of solutions to commonly asked questions. We try to keep this document up-to-date.
 
-> Neodigm 55 Popups are “declarative”. That means that you simply add a tag to your existing HTML. No JavaScript required. You can use JavaScript if you want however it's not necessary.
+> Neodigm 55 Popups are “declarative” and HTML first. That means that you simply add a tag to your existing HTML. No JavaScript required. You can use JavaScript if you want however it's not necessary.
 
 ***
 ## Open a new Popup with JavaScript
@@ -195,14 +195,14 @@ data-n55-enchanted-cta-size="medium" data-n55-theme="night"
 ## Add a Powered by Neodigm 55 button to advocate websites.
 
 ```
-<a id="js-powered-by--xsm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
+<a id="js-powered-by--sm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
 target="_blank" rel="noopener" tabindex="0" aria-haspopup="true"
 data-n55-enchanted-cta-hover-an="true"
 data-n55-enchanted-cta
 data-n55-enchanted-cta-ambient="emit"
 data-n55-enchanted-cta-dont-touch="true"
 data-n55-enchanted-cta-shape-off="false"
-data-n55-enchanted-cta-size="xsmall"
+data-n55-enchanted-cta-size="small"
 data-n55-flash-theme="marcom"
 data-n55-theme="night"
 data-n55-toast="Powered by Neodigm ✨ 55"
