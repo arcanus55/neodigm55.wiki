@@ -1,4 +1,4 @@
-# Neodigm 55 Declarative Attributes API | Roadmap v2.4
+# Neodigm 55 Declarative Attributes API | Roadmap v2.6
 
 ### Neodigm Popups (NeodigmSodaPop)
 
