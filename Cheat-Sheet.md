@@ -248,6 +248,14 @@ neodigm-kpi[data-n55-theme='secondary'] { background: radial-gradient(circle, #9
 [data-n55-select][data-n55-theme='secondary']     { border-color: #91C540ff !important; color: #005f88 !important; }
 ```
 
+## Customize Library Options (Overrides)
+
+```
+<script> // Turn off console version logging and turn down volume
+let neodigmOptCustom = { CONSOLE_LOG_VER:false, W4S_VOLUME: .016 }
+</script>
+```
+
 <p align="center">
   <a target="_blank" href="https://thescottkrause.com/emerging_tech/neodigm55_ux_library/">
     <img src="https://neodigm.github.io/brand_logo_graphic_design/fantastic/discerning/25.webp" title="Infographics, UX, PWA, Typescript, Svelte, ThreeJS, Vue, and WASM" alt="TypeScript ⚡ WASM ✨ Svelte">
