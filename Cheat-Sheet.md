@@ -182,10 +182,10 @@ if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,300,0,0" />
 ```
 
-## Animate Enchanted CTA theme change in a Round Robin fashion with JavaScript (emphasis visual effect)
+## Animate Global theme change in a Round Robin fashion with JavaScript (emphasis visual effect)
 
 ```
-neodigmEnchantedCTA.robinTheme("party");
+neodigmUtils.robinTheme("party");  //. Defaults to Brand theme
 ```
 
 ```
