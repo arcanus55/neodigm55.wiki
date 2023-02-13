@@ -267,14 +267,14 @@ let neodigmOptCustom = { CONSOLE_LOG_VER:false, W4S_VOLUME: .016 }
 ```
 <!-- The Neodigm55 library is assumed to be installed.
 Paste the neodigm-widget element wherever you want the widget located.
-It will appear once the page is loaded. Replace he id data attribute value
+It will appear once the page is loaded. Replace the id data attribute value
 with the id of widget that you want to embed.
 -->
 
 <link rel="stylesheet" href="https://arcanus55.github.io/neodigm55/dist/neodigm55_v1_0_launchComplete.css"></link>
 <script src="https://arcanus55.github.io/neodigm55/dist/neodigm55_v1_0_launchComplete.js"></script>
 
-<neodigm-widget data-n55-widget-id="my_widget"></neodigm-widget>
+<neodigm-widget data-n55-widget-id="compress_json"></neodigm-widget>
 ```
 
 <p align="center">
