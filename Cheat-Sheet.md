@@ -297,6 +297,7 @@ function my_neodigm55_assets() {
 
 ```
 <script>
+// Turn on Feature Flag
 let neodigmOptCustom = {  neodigmWWInterval:true }
 </script>
 ```
