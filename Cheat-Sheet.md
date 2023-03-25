@@ -282,3 +282,13 @@ with the id of widget that you want to embed.
     <img src="https://neodigm.github.io/brand_logo_graphic_design/fantastic/discerning/25.webp" title="Infographics, UX, PWA, Typescript, Svelte, ThreeJS, Vue, and WASM" alt="TypeScript ⚡ WASM ✨ Svelte">
   </a>
 </p>
+
+## Load Neodigm 55 into a WordPress site
+
+```
+add_action( 'wp_enqueue_scripts', 'my_neodigm55_assets' );
+function my_neodigm55_assets() {
+    wp_enqueue_style( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_4.min.css' , __FILE__ ) );
+    wp_enqueue_script( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_4.min.js' , __FILE__ ) );
+}
+```
