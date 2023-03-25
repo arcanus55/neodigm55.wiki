@@ -298,6 +298,7 @@ function my_neodigm55_assets() {
 ```
 <script>
 // Turn on Feature Flag
+// Turn  on debugger to verify | neodigmOpt.N55_DEBUG_lOG = true 
 let neodigmOptCustom = {  neodigmWWInterval:true }
 </script>
 ```
