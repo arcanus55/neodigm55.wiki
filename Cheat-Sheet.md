@@ -292,3 +292,11 @@ function my_neodigm55_assets() {
     wp_enqueue_script( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_4.min.js' , __FILE__ ) );
 }
 ```
+
+## Improve performance by overloading the setTimeout and setInterval with a multi-threaded implementation. This improves tasks that rely on the JS timer even while the tab no longer has the focus.
+
+```
+<script>
+let neodigmOptCustom = {  neodigmWWInterval:true }
+</script>
+```
