@@ -288,9 +288,23 @@ with the id of widget that you want to embed.
 ```
 add_action( 'wp_enqueue_scripts', 'my_neodigm55_assets' );
 function my_neodigm55_assets() {
-    wp_enqueue_style( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_4.min.css' , __FILE__ ) );
-    wp_enqueue_script( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_4.min.js' , __FILE__ ) );
+    wp_enqueue_style( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.css' , __FILE__ ) );
+    wp_enqueue_script( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.js' , __FILE__ ) );
 }
+```
+
+## Load Neodigm 55 into a Shopify Store
+
+```
+Navigate to: Online Store > Themes > [ ... ] > Edit Code
+Left Nav: theme.liquid
+Paste the following lines in the document head:
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.css"></link>
+<script src="https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.js"></script>
+<!-- (c) 2023 🗝️ www.theScottKrause.com -->
+
+Click Save
 ```
 
 ## Improve performance by overloading the setTimeout and setInterval with a multi-threaded implementation. This improves tasks that rely on the JS timer even while the tab no longer has the focus.
