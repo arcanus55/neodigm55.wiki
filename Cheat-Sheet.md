@@ -316,3 +316,16 @@ Click Save
 let neodigmOptCustom = {  neodigmWWInterval:true }
 </script>
 ```
+
+## The neodigmParallax component now supports more than one background image. Providing multiple images will result in one being selected at random
+
+```
+<neodigm-parallax data-n55-parallax='["https://www.thescottkrause.com/emerging_tech/curated-wasm-links_tn.webp", "https://www.thescottkrause.com/emerging_tech/neodigm55_UX_library_tn.webp"]'
+data-n55-parallax-size="small">
+    <section>
+        <aside>Random Background image selected at time of init</aside>
+    </section>
+</neodigm-parallax> 
+```
+
+
