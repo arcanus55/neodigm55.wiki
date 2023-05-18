@@ -317,15 +317,7 @@ let neodigmOptCustom = {  neodigmWWInterval:true }
 </script>
 ```
 
-## The neodigmParallax component now supports more than one background image. Providing multiple images will result in one being selected at random
-
+## The Long Tap function allows for an Enchanted CTA button to execute logic when it has been clicked or tapped for a longer period of time (about 3.4 seconds). This allows a single button to perform two actions, one when clicked, and another, more advanced function when long tapped.
 ```
-<neodigm-parallax data-n55-parallax='["https://www.thescottkrause.com/emerging_tech/curated-wasm-links_tn.webp", "https://www.thescottkrause.com/emerging_tech/neodigm55_UX_library_tn.webp"]'
-data-n55-parallax-size="small">
-    <section>
-        <aside>Random Background image selected at time of init</aside>
-    </section>
-</neodigm-parallax> 
+if( neodigmEnchantedCTA ) neodigmEnchantedCTA.setOnLongTap( function(){ alert("Advanced Feature"); }, "js-open-pup--cta")
 ```
-
-
