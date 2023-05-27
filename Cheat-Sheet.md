@@ -176,7 +176,7 @@ if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
  </neodigm-carousel>
 ```
 
-## Neodigm Carousel life-cycle event(s) On After Nav: This event will fire your callback function when ANY Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a PARTICULAR page. More than one function can fire when a page is presented (3 max), in this case they will fire in the order of specificity, meaning the function assigned a page number will first first, then the function assigned at the Carousel level, then the function assigned to all Carousel instances.
+## Neodigm Carousel life-cycle event(s) On After Nav: This event will fire your callback function when ANY Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a PARTICULAR page. More than one function can fire when a page is presented (3 max), in this case they will fire in the order of specificity, meaning the function assigned a page number will firs, then the function assigned at the Carousel level, then the function assigned to all Carousel instances.
 
 ```
 // This function will execute whenever Page 2 of the Carousel with the id of "js-carousel-inpup" is presented.
