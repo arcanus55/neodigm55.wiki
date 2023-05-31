@@ -243,6 +243,7 @@ data-n55-wired4sound-click="7"
 ## When an Enchanted CTA button has a theme of disabled:
 
 - It will appear gray
+- It will not display to mouse pointer
 - It will not fire hover animation
 - It will not fire ambient animation
 - It will not be touchable (exclude)
@@ -251,6 +252,8 @@ data-n55-wired4sound-click="7"
 - It will not fire a declarative Toast
 - It will not fire a Tulip (Tooltip)
 - It will not Flash a theme
+
+However, it will participate in the roundRobin theme change.
 
 ## Customize White Labeled CSS (Overrides)
 
