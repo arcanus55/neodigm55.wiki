@@ -348,3 +348,11 @@ if( neodigmEnchantedCTA ) neodigmEnchantedCTA.setOnLongTap( function(){ alert("A
 ```
 <neodigm-acticon data-n55-theme="brand" data-n55-size="xsmall" data-n55-tulip="Search"><neodigm-icon class="material-symbols-outlined">search</neodigm-icon></neodigm-acticon>
 ```
+
+## The Tulip component (Tooltip) will display a temporal floating text tip in the proximity of an element when hovered (not on mobile) or when actuated via JavaScript (works on mobile). This behavior is triggered by the existence of the data-n55-tulip attribute. This attribute can contain simple text, like "hello world", or for advanced configuration a JSON string. Up to two lines of text are allowed, delimited by the pipe character "|". When opened declaratively the tulip is dismissed upon click, mouse exit, scroll, resize, or reorientate.  
+```
+data-n55-tulip='{"msg":"Advanced Config","mrq":false,"tmpt":"","theme":"brand","size":"small","position":"top|right|bottom|left","icon":""}'
+```
+```
+onclick="neodigmTulip.autoOpen('#js-tulip__auto--target')"
+```
