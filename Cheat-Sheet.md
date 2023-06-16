@@ -358,5 +358,5 @@ onclick="neodigmTulip.autoOpen('#js-tulip__auto--target')"
 ```
 ```
 // Life Cycle Callback (supports ID specification)
-neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); } )
+neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-tulip__auto--target" )
 ```
