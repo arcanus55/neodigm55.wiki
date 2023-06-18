@@ -360,3 +360,8 @@ onclick="neodigmTulip.autoOpen('#js-tulip__auto--target')"
 // Life Cycle Callback (optional ID specification)
 neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-tulip__auto--target" )
 ```
+
+## The Juicebar component is a branded infinite animated progressive progress bar (aka spinner). 
+```
+<neodigm-juicebar role="progressbar" data-n55-theme="brand" data-n55-size="small"><div></div></neodigm-juicebar>
+```
