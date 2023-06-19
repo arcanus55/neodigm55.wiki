@@ -199,7 +199,7 @@ neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav Al
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,300,0,0" />
 ```
 
-## Animate Global theme change in a Round Robin fashion with JavaScript (emphasis visual effect)
+## Animate Global theme change in a Round Robin fashion with JavaScript (emphasis visual effect). Note: Does not fire on GHOST or DISABLED themed components.
 
 ```
 neodigmUtils.robinTheme("party");  //. Defaults to Brand theme
