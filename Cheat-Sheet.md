@@ -86,9 +86,9 @@ window.addEventListener('DOMContentLoaded', (ev) => {
 });
 ```
 
-## Fire a Google Analytics event when a Popup is opened
+## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
 
-Configure Google Tag Manager events for the following dataLayer tags:
+Configure Google Tag Manager events / variables for the following dataLayer tags:
 * n55_gtm_dl_cta (CTA button clicked)
 * n55_gtm_dl_toast (Toast message)
 * n55_gtm_dl_pop_open (A Soda Pop opened)
