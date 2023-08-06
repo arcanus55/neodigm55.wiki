@@ -243,15 +243,16 @@ data-n55-enchanted-cta-size="medium" data-n55-theme="night"
 ## When an Enchanted CTA button has a theme of disabled:
 
 - It will appear gray
-- It will not display to mouse pointer
+- It will not display a mouse pointer
 - It will not fire hover animation
 - It will not fire ambient animation
-- It will not be touchable (exclude)
+- It will not be touchable (exclude ambient animation)
 - It will not fire hover or click audio
-- It will not fire a declarative Soda Pop
+- It will not fire a declarative Soda Pop (Popup)
 - It will not fire a declarative Toast
 - It will not fire a Tulip (Tooltip)
 - It will not Flash a theme
+- It will not fire a Poptart (Popover)
 
 However, it will participate in the roundRobin theme change.
 
