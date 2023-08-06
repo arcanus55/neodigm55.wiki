@@ -365,7 +365,7 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 ```
 <neodigm-juicebar role="progressbar" data-n55-theme="brand" data-n55-size="small"><div></div></neodigm-juicebar>
 ```
-## 
+## Neodigm Poptart Component
 
   ____             _             _   
  |  _ \ ___  _ __ | |_ __ _ _ __| |_ 
