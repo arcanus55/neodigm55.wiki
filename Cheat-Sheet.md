@@ -365,3 +365,31 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 ```
 <neodigm-juicebar role="progressbar" data-n55-theme="brand" data-n55-size="small"><div></div></neodigm-juicebar>
 ```
+## 
+
+  ____             _             _   
+ |  _ \ ___  _ __ | |_ __ _ _ __| |_ 
+ | |_) / _ \| '_ \| __/ _` | '__| __|
+ |  __/ (_) | |_) | || (_| | |  | |_ 
+ |_|   \___/| .__/ \__\__,_|_|   \__|
+            |_|                      
+
+1. A Poptart is ~~singleton~~
+2. A Poptart maintains its state even when not visible (reopened)
+3. A Poptart is never modal
+4. A Poptart can be actuated declaratively or by API ( `autoOpen` ) within ANY viewport 👁️
+5. A Poptart closes upon click/tap outside, escape key, or explicit `neodigmPoptart.close()`
+6. A Poptart has life-cycle events ( `setOnBeforeOpen setOnAfterOpen setOnClose` )
+7. A Poptart can exist inside a Soda Pop and/or Carousel
+8. A Carousel, Tulip, and Parallax can exist inside a Poptart
+9. A Poptart is X Y Z H (auto Y scroll) W fixed
+10. A Poptart's width and coordinates may be inherited from it's bound actuator component
+11. A Poptart's theme can be explicitly defined or inherited from it's actuating (bound) component (flash theme may take precedence)
+12. A Poptart animates on / off /w event audio 👁️
+13. All Poptart functionality may be paused indefinitely or for a finite amount of time ( `neodigmPoptart.pause( 1000 )` )
+14. A Poptart supports custom Adobe analytics / Google analytics dataLayer ( `N55_GTM_DL_POPTRT` )
+15. A Poptart supports  Dark / Light mode (ampm) background & border
+16. A Poptart cannot be disabled but will not be opened if its bound component is disabled
+19. A Poptart will not be visible when printing
+20. A Poptart may render an arrow pointing at its bound component ( `"arrow":true` )👁️
+21. A Poptart z-index is soft coded and configurable ( `N55_ZIND` )
