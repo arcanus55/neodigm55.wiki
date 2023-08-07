@@ -375,16 +375,18 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 @@ text in purple (and bold)@@
 ```
 
-```diff 
--  ____             _             _   
-- |  _ \ ___  _ __ | |_ __ _ _ __| |_ 
-- | |_) / _ \| '_ \| __/ _` | '__| __|
-- |  __/ (_) | |_) | || (_| | |  | |_ 
-- |_|   \___/| .__/ \__\__,_|_|   \__|
--            |_|                      
+```
+  ____             _             _   
+ |  _ \ ___  _ __ | |_ __ _ _ __| |_ 
+ | |_) / _ \| '_ \| __/ _` | '__| __|
+ |  __/ (_) | |_) | || (_| | |  | |_ 
+ |_|   \___/| .__/ \__\__,_|_|   \__|
+            |_|                      
+```diff
+! The Neodigm Poptart component (Popover) is a transient view that shows on a content screen when a user clicks or hovers a button or within any defined region of interaction.
 ```
 
-1. A Poptart is ~~singleton~~
+1. A Poptart is fired via a hover ( not on mobile ) or click attribute ( `data-n55-poptart-hover="id" data-n55-poptart-click="id"` )
 2. A Poptart maintains its state even when not visible (reopened)
 3. A Poptart is never modal
 4. A Poptart can be actuated declaratively or by API ( `autoOpen` ) within ANY viewport 👁️
