@@ -375,12 +375,14 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 @@ text in purple (and bold)@@
 ```
 
-```diff !  ____             _             _   ```
-```diff ! |  _ \ ___  _ __ | |_ __ _ _ __| |_ ```
-```diff ! | |_) / _ \| '_ \| __/ _` | '__| __|```
-```diff ! |  __/ (_) | |_) | || (_| | |  | |_ ```
-```diff ! |_|   \___/| .__/ \__\__,_|_|   \__|```
-```diff !            |_|                      ```
+```diff 
+-  ____             _             _   
+- |  _ \ ___  _ __ | |_ __ _ _ __| |_ 
+- | |_) / _ \| '_ \| __/ _` | '__| __|
+- |  __/ (_) | |_) | || (_| | |  | |_ 
+- |_|   \___/| .__/ \__\__,_|_|   \__|
+-            |_|                      
+```
 
 1. A Poptart is ~~singleton~~
 2. A Poptart maintains its state even when not visible (reopened)
