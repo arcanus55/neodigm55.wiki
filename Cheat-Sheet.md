@@ -367,13 +367,6 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 <neodigm-juicebar role="progressbar" data-n55-theme="brand" data-n55-size="small"><div></div></neodigm-juicebar>
 ```
 ## Neodigm Poptart Component
-```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
 
 ```diff
   ____             _             _   
@@ -383,7 +376,7 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
  |_|   \___/| .__/ \__\__,_|_|   \__|
             |_|                      
 
-! The Neodigm Poptart component (Popover) is a transient view that shows on a content screen when a user clicks or hovers a button or within any defined region of interaction.
+! The Neodigm Poptart component (Popover) is a transient view that overlays on top of the page when a user clicks or hovers a button or within any defined region of interaction.
 ```
 
 1. A Poptart is fired via a hover ( not on mobile ) or click attribute ( `data-n55-poptart-hover="id" data-n55-poptart-click="id"` )
