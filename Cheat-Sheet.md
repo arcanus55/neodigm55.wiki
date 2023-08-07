@@ -382,6 +382,8 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
  |  __/ (_) | |_) | || (_| | |  | |_ 
  |_|   \___/| .__/ \__\__,_|_|   \__|
             |_|                      
+```
+
 ```diff
 ! The Neodigm Poptart component (Popover) is a transient view that shows on a content screen when a user clicks or hovers a button or within any defined region of interaction.
 ```
