@@ -384,7 +384,7 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 3. A Poptart is never modal
 4. A Poptart can be actuated declaratively or by API ( `autoOpen` ) within ANY viewport 👁️
 5. A Poptart closes upon click/tap outside, escape key, or explicit `neodigmPoptart.close( id )`
-6. A Poptart has life-cycle events ( `setOnBeforeOpen setOnAfterOpen setOnClose` )
+6. A Poptart has life-cycle events ( `setOnBeforeOpen setOnAfterOpen setOnClose` ).
 The On Before Open event must return `true` to perform the open. The On Close event must also return `true` for the Poptart instance to be closed.
 7. A Poptart can exist inside a Soda Pop and/or Carousel
 8. A Carousel, Tulip, and Parallax can exist inside a Poptart
