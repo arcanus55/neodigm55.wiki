@@ -150,23 +150,23 @@ if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 })
 ```
 
-## Basic Carousel template with declarative navigation
+## Basic Carousel template with declarative navigation and named pages
 
 ```
  <neodigm-carousel id="js-carousel-inpup">
     <section>
-        <section>
+        <section data-n55-carousel-page-name="PageOne">
             <h6>Page Tab Region 1</h6>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 3}'>2.4</a>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
         </section>
-        <section>
+        <section data-n55-carousel-page-name="PageTwo">
             <h6>Page Tab Region 2</h6>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
         </section>
-        <section>
+        <section data-n55-carousel-page-name="PageThree">
             <h6>Page Tab Region 3</h6>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 1}'>2</a>
