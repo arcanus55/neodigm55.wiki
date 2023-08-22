@@ -18,26 +18,14 @@ if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume
 ## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
 
 Configure Google Tag Manager events / variables for the following dataLayer tags:
-* n55_gtm_dl_cta (CTA button clicked)
-* n55_gtm_dl_toast (Toast message)
-* n55_gtm_dl_pop_open (A Soda Pop opened)
-* n55_gtm_dl_pop_close (A Soda Pop Closed)
 
-## Display a Toast message when the user's mouse exits the page, as if to close the tab
-
-```
-setTimeout(function(){
-  if( neodigmSodaPop ){
-      neodigmSodaPop.setOnBeforeUserExit( function(){ neodigmToast.q("Thanks for Vistiting|Bookmark, Star, and Install as PWA!", "info") } )
-  }
-}, 3e3)
-```
-
-## Create a Toast message only if there are no current messages in the queue
-
-```
-if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
-```
+* N55_GTM_DL_CARSL: "n55_gtm_dl_carsl"
+* N55_GTM_DL_CTA: "n55_gtm_dl_cta"
+* N55_GTM_DL_KPI: "n55_gtm_dl_kpi"
+* N55_GTM_DL_POP_CLOSE: "n55_gtm_dl_pop_close"
+* N55_GTM_DL_POP_OPEN: "n55_gtm_dl_pop_open"
+* N55_GTM_DL_POPTRT: "n55_gtm_dl_poptrt"
+* N55_GTM_DL_TOAST: "n55_gtm_dl_toast"
 
 ## Play either an opening and closing sound when any Summary / Detail is toggled
 
@@ -57,7 +45,7 @@ if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
         <section data-n55-carousel-page-name="PageOne">
             <h6>Page Tab Region 1</h6>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 3}'>2.4</a>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 2.4}'>2.4</a>
             <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
         </section>
         <section data-n55-carousel-page-name="PageTwo">
@@ -375,6 +363,35 @@ neodigmSodaPop.setOnAfterOpen( function(){
         if( elFB ) elFB.textContent = neodigmSodaPop.tsOpenText
     }, 1000)                
 })
+```
+
+## Neodigm Toast Component
+
+```diff
+___________                    __   
+\__    ___/________    _______/  |_ 
+  |    | /  _ \__  \  /  ___/\   __\
+  |    |(  <_> ) __ \_\___ \  |  |  
+  |____| \____(____  /____  > |__|  
+                   \/     \/        
+
+! The Neodigm Toast component is a super convenient way to show a quick message without disrupting the user’s flow. It just pops from the bottom of the screen, displays a message, and then animates off screen.
+```
+
+## Display a Toast message when the user's mouse exits the page, as if to close the tab
+
+```
+setTimeout(function(){
+  if( neodigmSodaPop ){
+      neodigmSodaPop.setOnBeforeUserExit( function(){ neodigmToast.q("Thanks for Vistiting|Bookmark, Star, and Install as PWA!", "info") } )
+  }
+}, 3e3)
+```
+
+## Create a Toast message only if there are no current messages in the queue
+
+```
+if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 ```
 
 ## Neodigm Poptart Component (Popover)
