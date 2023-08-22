@@ -15,58 +15,6 @@
 if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
 ```
 
-## Open a new Popup and Shake with JavaScript
-
-```
-neodigmSodaPop.autoOpen('myPopup_id').shake()
-```
-
-## Turn on Marquee display when ANY Popup is opened
-
-```
-window.addEventListener('DOMContentLoaded', ( ev ) => {
-    setTimeout(function(){
-        if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( function(){
-            neodigmMetronome.init()
-            neodigmMarquee.init()
-        })            
-    }, 3200)
-});
-```
-
-## Turn on Marquee display when a **particular (myPopupId)** Popup is opened
-
-```
-window.addEventListener('DOMContentLoaded', ( ev ) => {
-    setTimeout(function(){
-        if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( function(){
-            neodigmMetronome.init()
-            neodigmMarquee.init()
-        }, "myPopupId")            
-    }, 3200)
-});  // Note the DEFAULT function will also fire (after this function)
-```
-
-## Display animated Claire canvas wipe-on when any Popup is opened and closed
-
-```
-window.addEventListener('DOMContentLoaded', (ev) => {
-    setTimeout(function(){
-        if( neodigmSodaPop && neodigmMarquee && neodigmEnchantedCTA ){
-            neodigmSodaPop.setOnAfterOpen( function(){
-                NeodigmClaire.showCanv('neodigm-sodapop').setTheme( ['brand','danger','info'] ).initCanvOn('neodigm-sodapop').waxOn('neodigm-sodapop')
-            });
-            neodigmSodaPop.setOnClose( function(){
-                NeodigmClaire.showCanv('neodigm-sodapop').initCanvOff('neodigm-sodapop').waxOff('neodigm-sodapop')
-            });
-            neodigmSodaPop.setOnBeforeUserExit( function(){
-                neodigmToast.q("Thanks for Vistiting|Bookmark, Star, and Install as PWA!", "info")
-            } )
-        }
-    }, 3e3)
-});
-```
-
 ## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
 
 Configure Google Tag Manager events / variables for the following dataLayer tags:
@@ -366,18 +314,68 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 neodigmSodaPop.autoOpen('myPopup_id')
 ```
 
-
 ## Close a Popup with JavaScript
 
 ```
 neodigmSodaPop.close()
 ```
 
-
 ## Shake the current Popup with JavaScript
 
 ```
 neodigmSodaPop.shake()
+```
+
+## Open a new Popup and Shake with JavaScript
+
+```
+neodigmSodaPop.autoOpen('myPopup_id').shake()
+```
+
+## Turn on Marquee display when ANY Popup is opened
+
+```
+window.addEventListener('DOMContentLoaded', ( ev ) => {
+    setTimeout(function(){
+        if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( function(){
+            neodigmMetronome.init()
+            neodigmMarquee.init()
+        })            
+    }, 3200)
+});
+```
+
+## Turn on Marquee display when a **particular (myPopupId)** Popup is opened
+
+```
+window.addEventListener('DOMContentLoaded', ( ev ) => {
+    setTimeout(function(){
+        if( neodigmSodaPop && neodigmMarquee ) neodigmSodaPop.setOnAfterOpen( function(){
+            neodigmMetronome.init()
+            neodigmMarquee.init()
+        }, "myPopupId")            
+    }, 3200)
+});  // Note the DEFAULT function will also fire (after this function)
+```
+
+## Display animated Claire canvas wipe-on when any Popup is opened and closed
+
+```
+window.addEventListener('DOMContentLoaded', (ev) => {
+    setTimeout(function(){
+        if( neodigmSodaPop && neodigmMarquee && neodigmEnchantedCTA ){
+            neodigmSodaPop.setOnAfterOpen( function(){
+                NeodigmClaire.showCanv('neodigm-sodapop').setTheme( ['brand','danger','info'] ).initCanvOn('neodigm-sodapop').waxOn('neodigm-sodapop')
+            });
+            neodigmSodaPop.setOnClose( function(){
+                NeodigmClaire.showCanv('neodigm-sodapop').initCanvOff('neodigm-sodapop').waxOff('neodigm-sodapop')
+            });
+            neodigmSodaPop.setOnBeforeUserExit( function(){
+                neodigmToast.q("Thanks for Vistiting|Bookmark, Star, and Install as PWA!", "info")
+            } )
+        }
+    }, 3e3)
+});
 ```
 
 ## Neodigm Poptart Component (Popover)
