@@ -23,36 +23,6 @@ Configure Google Tag Manager events / variables for the following dataLayer tags
 * n55_gtm_dl_pop_open (A Soda Pop opened)
 * n55_gtm_dl_pop_close (A Soda Pop Closed)
 
-
-## Automatically open a popup when the URI contains the id of a popup
-
-```
-setTimeout(()=>{  //  autoOpen if in query string
-    let autoOpenParm = new URLSearchParams( document.location.search )
-    autoOpenParm = autoOpenParm.get("autoOpen")
-    if( autoOpenParm && neodigmSodaPop ) {
-        neodigmSodaPop.autoOpen( autoOpenParm )
-        autoOpenParm = autoOpenParm + "_cb"  // Callback by append naming convention
-        if(typeof window[ autoOpenParm ] === "function") neodigmSodaPop.setOnAfterOpen( window[ autoOpenParm ] )
-    } // Note: Cannot open in fullscreen mode when opened via URL param
-},876)
-```
-## Display a timer representing the duration that the popup has been open
-
-```
-neodigmSodaPop.setOnAfterOpen( function(){
-    neodigmSodaPop.tsOpen = Date.now()
-    setInterval(function(){
-        let nSecs = (Date.now() - neodigmSodaPop.tsOpen) / 1000
-        let nMins = Math.floor( nSecs / 60 )
-        let nMinSecs = Math.floor( nSecs - (nMins * 60) )
-        let elFB = document.querySelector("#js-precache-h3-fb")
-        neodigmSodaPop.tsOpenText = nMins + " min " + nMinSecs + " sec "
-        if( elFB ) elFB.textContent = neodigmSodaPop.tsOpenText
-    }, 1000)                
-})
-```
-
 ## Display a Toast message when the user's mouse exits the page, as if to close the tab
 
 ```
@@ -376,6 +346,35 @@ window.addEventListener('DOMContentLoaded', (ev) => {
         }
     }, 3e3)
 });
+```
+
+## Automatically open a popup when the URI contains the id of a popup
+
+```
+setTimeout(()=>{  //  autoOpen if in query string
+    let autoOpenParm = new URLSearchParams( document.location.search )
+    autoOpenParm = autoOpenParm.get("autoOpen")
+    if( autoOpenParm && neodigmSodaPop ) {
+        neodigmSodaPop.autoOpen( autoOpenParm )
+        autoOpenParm = autoOpenParm + "_cb"  // Callback by append naming convention
+        if(typeof window[ autoOpenParm ] === "function") neodigmSodaPop.setOnAfterOpen( window[ autoOpenParm ] )
+    } // Note: Cannot open in fullscreen mode when opened via URL param
+},876)
+```
+## Display a timer representing the duration that the popup has been open
+
+```
+neodigmSodaPop.setOnAfterOpen( function(){
+    neodigmSodaPop.tsOpen = Date.now()
+    setInterval(function(){
+        let nSecs = (Date.now() - neodigmSodaPop.tsOpen) / 1000
+        let nMins = Math.floor( nSecs / 60 )
+        let nMinSecs = Math.floor( nSecs - (nMins * 60) )
+        let elFB = document.querySelector("#js-precache-h3-fb")
+        neodigmSodaPop.tsOpenText = nMins + " min " + nMinSecs + " sec "
+        if( elFB ) elFB.textContent = neodigmSodaPop.tsOpenText
+    }, 1000)                
+})
 ```
 
 ## Neodigm Poptart Component (Popover)
