@@ -8,25 +8,6 @@
 > Neodigm 55 Popups are “declarative” and HTML first. That means that you simply add a tag to your existing HTML. No JavaScript required. You can use JavaScript if you want however it's not necessary.
 
 ***
-## Open a new Popup with JavaScript
-
-```
-neodigmSodaPop.autoOpen('myPopup_id')
-```
-
-
-## Close a Popup with JavaScript
-
-```
-neodigmSodaPop.close()
-```
-
-
-## Shake the current Popup with JavaScript
-
-```
-neodigmSodaPop.shake()
-```
 
 ## Turn up volume, play a sound then turn it back down
 
@@ -366,15 +347,48 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 ```
 <neodigm-juicebar role="progressbar" data-n55-theme="brand" data-n55-size="small"><div></div></neodigm-juicebar>
 ```
-## Neodigm Poptart Component
+## Neodigm SodaPop Component (Popup)
 
 ```diff
-  ____             _             _   
- |  _ \ ___  _ __ | |_ __ _ _ __| |_ 
- | |_) / _ \| '_ \| __/ _` | '__| __|
- |  __/ (_) | |_) | || (_| | |  | |_ 
- |_|   \___/| .__/ \__\__,_|_|   \__|
-            |_|                      
+  _________          .___     __________              
+ /   _____/ ____   __| _/____ \______   \____ ______  
+ \_____  \ /  _ \ / __ |\__  \ |     ___/  _ \\____ \ 
+ /        (  <_> ) /_/ | / __ \|    |  (  <_> )  |_> >
+/_______  /\____/\____ |(____  /____|   \____/|   __/ 
+        \/            \/     \/               |__|    
+
+! The Neodigm SodaPop Component (Popup) stays fixed when the page scrolls. It stays focused because the background is blurred. It sizes automatically to fit your content.
+```
+
+## Open a new Popup with JavaScript
+
+```
+neodigmSodaPop.autoOpen('myPopup_id')
+```
+
+
+## Close a Popup with JavaScript
+
+```
+neodigmSodaPop.close()
+```
+
+
+## Shake the current Popup with JavaScript
+
+```
+neodigmSodaPop.shake()
+```
+
+## Neodigm Poptart Component (Popover)
+
+```diff
+__________           ___________              __   
+\______   \____ _____\__    ___/____ ________/  |_ 
+ |     ___/  _ \\____ \|    |  \__  \\_  __ \   __\
+ |    |  (  <_> )  |_> >    |   / __ \|  | \/|  |  
+ |____|   \____/|   __/|____|  (____  /__|   |__|  
+                |__|                \/             
 
 ! The Neodigm Poptart component (Popover) is a transient view that overlays on top of the page when a user clicks or hovers a button or within any defined region of interaction.
 ```
