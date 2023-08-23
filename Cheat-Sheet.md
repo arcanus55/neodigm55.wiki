@@ -15,91 +15,6 @@
 if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
 ```
 
-## Animate Global theme change in a Round Robin fashion with JavaScript (emphasis visual effect). Note: Does not fire on GHOST or DISABLED themed components.
-
-```
-neodigmUtils.robinTheme("party");  //. Defaults to Brand theme
-```
-
-```
-<a id="js-nav-roic-3" href="#"
-onclick='neodigmCarousel.nav({"id": "js-caro-roic", "nav": "prev"})'
-data-n55-enchanted-cta data-n55-enchanted-cta-dont-touch="true"
-data-n55-enchanted-cta-shape-off="true" data-n55-enchanted-cta-hover-an="true"
-data-n55-enchanted-cta-size="medium" data-n55-theme="night"
-><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Back</span><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Previous Page</span>
-</a>
-```
-
-## Add a Powered by Neodigm 55 button to advocate websites.
-
-```
-	<a id="js-powered-by--sm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
-	target="_blank" rel="noopener" tabindex="0" aria-haspopup="true"
-	data-n55-enchanted-cta-hover-an="true"
-	data-n55-enchanted-cta
-	data-n55-enchanted-cta-ambient="emit"
-	data-n55-enchanted-cta-dont-touch="true"
-	data-n55-enchanted-cta-shape-off="false"
-	data-n55-enchanted-cta-size="medium"
-	data-n55-flash-theme="marcom"
-	data-n55-theme="ghost"
-	data-n55-toast="Powered by ✨ Neodigm 55"
-	data-n55-wired4sound-click="7"
-	><span data-n55-wired4sound-mouseover="3">Powered by ✨ Neodigm 55</span>
-	<span>
-	    <neodigm-marquee data-n55-marquee-text=" Neodigm 55 is different.  It's an eclectic UX micro-library.  The lightweight components come together in a unique way that makes your website playful, fun, and bounce-proof.  Because it’s so easy to get started it is the perfect solution for quick landing pages, business accelerators, and event sites.  Enhanced CTA Buttons command attention and have a mind of their own.  They drive conversions with ambient and interactive animation.  Neodigm Toast is a super convenient way to show a quick message without disrupting the user’s flow.  It just pops from the bottom of the screen, displays a message, and then animates off.  Parallax scrolling is a web design technique in which the website background remains fixed while the foreground moves.  This results in a 3D effect as visitors scroll down the site, adding a sense of depth and creating a more immersive browsing experience.  Neodigm 55 is a small, fast, batteries included, HTML first, low code, responsive, analytics friendly, opinionated, accessible, tweaked to oblivion, future-proof, business accelerating, UX solution.  "
-	    data-n55-flash-theme="party"
-	    data-n55-wired4sound-click="5" data-n55-wired4sound-mouseover="3"
-	    data-n55-marquee-size="small" data-n55-marquee-direction="false"><pre data-n55-theme="ghost"></pre></neodigm-marquee>
-	</span>
-	</a>
-```
-
-## Customize White Labeled CSS (Overrides)
-
-```
-/*  N55 overrides  */
-/* brand */
-.l-snackbar .snackbar__cont[data-n55-theme='brand'] { box-shadow: inset #0082ba 0 0 6px 2px !important; background: linear-gradient(45deg, #0082ba 0%, #0082ba 100%) !important; }
-.l-snackbar .snackbar__cont[data-n55-theme='brand'] .snackbar__progbar { background-color: #005f88 !important }
-.l-snackbar .snackbar__cont[data-n55-theme='brand'] .snackbar__progbar { background: #005f88 !important }
-[data-n55-enchanted-cta][data-n55-theme='brand'] { background: linear-gradient(#0082ba, #00629a) !important; }
-neodigm-kpi[data-n55-theme='brand'] { background: radial-gradient(circle, #005f88 0%, #00629a 100%) !important; }
-[data-n55-select][data-n55-theme='brand']     { border-color: #005f88 !important; color: #005f88 !important; }
-
-/* secondary */
-.l-snackbar .snackbar__cont[data-n55-theme='secondary'] { box-shadow: inset #CFD92Cff 0 0 6px 2px !important; background: linear-gradient(45deg, #CFD92Cff 0%, #CFD92Cff 100%) !important; }
-.l-snackbar .snackbar__cont[data-n55-theme='secondary'] .snackbar__progbar { background-color: #91C540ff !important }
-.l-snackbar .snackbar__cont[data-n55-theme='secondary'] .snackbar__progbar { background: #91C540ff !important }
-[data-n55-enchanted-cta][data-n55-theme='secondary'] { background: linear-gradient(#91C540ff, #81B530ff) !important; }
-neodigm-kpi[data-n55-theme='secondary'] { background: radial-gradient(circle, #91C540ff 0%, #91C540ff 100%) !important; }
-[data-n55-select][data-n55-theme='secondary']     { border-color: #91C540ff !important; color: #005f88 !important; }
-```
-
-## Customize Library Options (Overrides)
-
-```
-<script> // Turn off console version logging and turn down volume
-let neodigmOptCustom = { CONSOLE_LOG_VER:false, W4S_VOLUME: .016 }
-</script>
-```
-
-## Embed a Neodigm Widget on your own website
-
-```
-<!-- The Neodigm55 library is assumed to be installed.
-Paste the neodigm-widget element wherever you want the widget located.
-It will appear once the page is loaded. Replace the id data attribute value
-with the id of widget that you want to embed.
--->
-
-<link rel="stylesheet" href="https://arcanus55.github.io/neodigm55/dist/neodigm55_v1_0_launchComplete.css"></link>
-<script src="https://arcanus55.github.io/neodigm55/dist/neodigm55_v1_0_launchComplete.js"></script>
-
-<neodigm-widget data-n55-widget-id="compress_json"></neodigm-widget>
-```
-
 <p align="center">
   <a target="_blank" href="https://thescottkrause.com/emerging_tech/neodigm55_ux_library/">
     <img src="https://neodigm.github.io/brand_logo_graphic_design/fantastic/discerning/25.webp" title="Infographics, UX, PWA, Typescript, Svelte, ThreeJS, Vue, and WASM" alt="TypeScript ⚡ WASM ✨ Svelte">
@@ -467,4 +382,87 @@ Configure Google Tag Manager events / variables for the following dataLayer tags
 })
 ```
 
+## Animate Global theme change in a Round Robin fashion with JavaScript (emphasis visual effect). Note: Does not fire on GHOST or DISABLED themed components.
 
+```
+neodigmUtils.robinTheme("party");  //. Defaults to Brand theme
+```
+
+```
+<a id="js-nav-roic-3" href="#"
+onclick='neodigmCarousel.nav({"id": "js-caro-roic", "nav": "prev"})'
+data-n55-enchanted-cta data-n55-enchanted-cta-dont-touch="true"
+data-n55-enchanted-cta-shape-off="true" data-n55-enchanted-cta-hover-an="true"
+data-n55-enchanted-cta-size="medium" data-n55-theme="night"
+><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Back</span><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Previous Page</span>
+</a>
+```
+
+## Add a Powered by Neodigm 55 button to advocate websites.
+
+```
+	<a id="js-powered-by--sm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
+	target="_blank" rel="noopener" tabindex="0" aria-haspopup="true"
+	data-n55-enchanted-cta-hover-an="true"
+	data-n55-enchanted-cta
+	data-n55-enchanted-cta-ambient="emit"
+	data-n55-enchanted-cta-dont-touch="true"
+	data-n55-enchanted-cta-shape-off="false"
+	data-n55-enchanted-cta-size="medium"
+	data-n55-flash-theme="marcom"
+	data-n55-theme="ghost"
+	data-n55-toast="Powered by ✨ Neodigm 55"
+	data-n55-wired4sound-click="7"
+	><span data-n55-wired4sound-mouseover="3">Powered by ✨ Neodigm 55</span>
+	<span>
+	    <neodigm-marquee data-n55-marquee-text=" Neodigm 55 is different.  It's an eclectic UX micro-library.  The lightweight components come together in a unique way that makes your website playful, fun, and bounce-proof.  Because it’s so easy to get started it is the perfect solution for quick landing pages, business accelerators, and event sites.  Enhanced CTA Buttons command attention and have a mind of their own.  They drive conversions with ambient and interactive animation.  Neodigm Toast is a super convenient way to show a quick message without disrupting the user’s flow.  It just pops from the bottom of the screen, displays a message, and then animates off.  Parallax scrolling is a web design technique in which the website background remains fixed while the foreground moves.  This results in a 3D effect as visitors scroll down the site, adding a sense of depth and creating a more immersive browsing experience.  Neodigm 55 is a small, fast, batteries included, HTML first, low code, responsive, analytics friendly, opinionated, accessible, tweaked to oblivion, future-proof, business accelerating, UX solution.  "
+	    data-n55-flash-theme="party"
+	    data-n55-wired4sound-click="5" data-n55-wired4sound-mouseover="3"
+	    data-n55-marquee-size="small" data-n55-marquee-direction="false"><pre data-n55-theme="ghost"></pre></neodigm-marquee>
+	</span>
+	</a>
+```
+
+## Customize White Labeled CSS (Overrides)
+
+```
+/*  N55 overrides  */
+/* brand */
+.l-snackbar .snackbar__cont[data-n55-theme='brand'] { box-shadow: inset #0082ba 0 0 6px 2px !important; background: linear-gradient(45deg, #0082ba 0%, #0082ba 100%) !important; }
+.l-snackbar .snackbar__cont[data-n55-theme='brand'] .snackbar__progbar { background-color: #005f88 !important }
+.l-snackbar .snackbar__cont[data-n55-theme='brand'] .snackbar__progbar { background: #005f88 !important }
+[data-n55-enchanted-cta][data-n55-theme='brand'] { background: linear-gradient(#0082ba, #00629a) !important; }
+neodigm-kpi[data-n55-theme='brand'] { background: radial-gradient(circle, #005f88 0%, #00629a 100%) !important; }
+[data-n55-select][data-n55-theme='brand']     { border-color: #005f88 !important; color: #005f88 !important; }
+
+/* secondary */
+.l-snackbar .snackbar__cont[data-n55-theme='secondary'] { box-shadow: inset #CFD92Cff 0 0 6px 2px !important; background: linear-gradient(45deg, #CFD92Cff 0%, #CFD92Cff 100%) !important; }
+.l-snackbar .snackbar__cont[data-n55-theme='secondary'] .snackbar__progbar { background-color: #91C540ff !important }
+.l-snackbar .snackbar__cont[data-n55-theme='secondary'] .snackbar__progbar { background: #91C540ff !important }
+[data-n55-enchanted-cta][data-n55-theme='secondary'] { background: linear-gradient(#91C540ff, #81B530ff) !important; }
+neodigm-kpi[data-n55-theme='secondary'] { background: radial-gradient(circle, #91C540ff 0%, #91C540ff 100%) !important; }
+[data-n55-select][data-n55-theme='secondary']     { border-color: #91C540ff !important; color: #005f88 !important; }
+```
+
+## Customize Library Options (Overrides)
+
+```
+<script> // Turn off console version logging and turn down volume
+let neodigmOptCustom = { CONSOLE_LOG_VER:false, W4S_VOLUME: .016 }
+</script>
+```
+
+## Embed a Neodigm Widget on your own website
+
+```
+<!-- The Neodigm55 library is assumed to be installed.
+Paste the neodigm-widget element wherever you want the widget located.
+It will appear once the page is loaded. Replace the id data attribute value
+with the id of widget that you want to embed.
+-->
+
+<link rel="stylesheet" href="https://arcanus55.github.io/neodigm55/dist/neodigm55_v1_0_launchComplete.css"></link>
+<script src="https://arcanus55.github.io/neodigm55/dist/neodigm55_v1_0_launchComplete.js"></script>
+
+<neodigm-widget data-n55-widget-id="compress_json"></neodigm-widget>
+```
