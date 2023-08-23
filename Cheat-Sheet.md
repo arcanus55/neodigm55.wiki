@@ -15,28 +15,6 @@
 if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
 ```
 
-## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
-
-Configure Google Tag Manager events / variables for the following dataLayer tags:
-
-* N55_GTM_DL_CARSL: "n55_gtm_dl_carsl"
-* N55_GTM_DL_CTA: "n55_gtm_dl_cta"
-* N55_GTM_DL_KPI: "n55_gtm_dl_kpi"
-* N55_GTM_DL_POP_CLOSE: "n55_gtm_dl_pop_close"
-* N55_GTM_DL_POP_OPEN: "n55_gtm_dl_pop_open"
-* N55_GTM_DL_POPTRT: "n55_gtm_dl_poptrt"
-* N55_GTM_DL_TOAST: "n55_gtm_dl_toast"
-
-## Play either an opening and closing sound when any Summary / Detail is toggled
-
-```
-[ ... document.querySelectorAll("summary") ].forEach( ( eD )=>{  // Summary Detail open close sounds
-    eD.addEventListener("click", function( ev ){
-        neodigmWired4Sound.sound( ev.currentTarget.parentElement.hasAttribute( "open" ) ? 9 : 7 )
-    })
-})
-```
-
 ## Basic Carousel template with declarative navigation and named pages
 
 ```
@@ -440,3 +418,40 @@ The On Before Open event must return `true` to perform the open. The On Close ev
 19. A Poptart will not be visible when printing
 20. A Poptart may render an arrow pointing at its bound component ( `"arrow":true` )👁️
 21. A Poptart z-index is soft coded and configurable ( `N55_ZIND` )
+
+## Neodigm Utilities
+
+```diff
+ ____ ______________.___.____    .______________.______________ _________
+|    |   \__    ___/|   |    |   |   \__    ___/|   \_   _____//   _____/
+|    |   / |    |   |   |    |   |   | |    |   |   ||    __)_ \_____  \ 
+|    |  /  |    |   |   |    |___|   | |    |   |   ||        \/        \
+|______/   |____|   |___|_______ \___| |____|   |___/_______  /_______  /
+                                \/                          \/        \/ 
+
+! The Neodigm Utilities are powerfull tools to augment the UX and make your life easier.
+```
+
+## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
+
+Configure Google Tag Manager events / variables for the following dataLayer tags:
+
+* N55_GTM_DL_CARSL: "n55_gtm_dl_carsl"
+* N55_GTM_DL_CTA: "n55_gtm_dl_cta"
+* N55_GTM_DL_KPI: "n55_gtm_dl_kpi"
+* N55_GTM_DL_POP_CLOSE: "n55_gtm_dl_pop_close"
+* N55_GTM_DL_POP_OPEN: "n55_gtm_dl_pop_open"
+* N55_GTM_DL_POPTRT: "n55_gtm_dl_poptrt"
+* N55_GTM_DL_TOAST: "n55_gtm_dl_toast"
+
+## Play either an opening and closing sound when any Summary / Detail is toggled
+
+```
+[ ... document.querySelectorAll("summary") ].forEach( ( eD )=>{  // Summary Detail open close sounds
+    eD.addEventListener("click", function( ev ){
+        neodigmWired4Sound.sound( ev.currentTarget.parentElement.hasAttribute( "open" ) ? 9 : 7 )
+    })
+})
+```
+
+
