@@ -80,12 +80,6 @@ neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav Al
 
 ```
 
-## Add a Material Design icon (neodigm-icon) to an Enchanted CTA instance
-
-```
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,300,0,0" />
-```
-
 ## Animate Global theme change in a Round Robin fashion with JavaScript (emphasis visual effect). Note: Does not fire on GHOST or DISABLED themed components.
 
 ```
@@ -126,22 +120,6 @@ data-n55-enchanted-cta-size="medium" data-n55-theme="night"
 	</span>
 	</a>
 ```
-
-## When an Enchanted CTA button has a theme of disabled:
-
-- It will appear gray
-- It will not display a mouse pointer
-- It will not fire hover animation
-- It will not fire ambient animation
-- It will not be touchable (exclude ambient animation)
-- It will not fire hover or click audio
-- It will not fire a declarative Soda Pop (Popup)
-- It will not fire a declarative Toast
-- It will not fire a Tulip (Tooltip)
-- It will not Flash a theme
-- It will not fire a Poptart (Popover)
-
-However, it will participate in the roundRobin theme change.
 
 ## Customize White Labeled CSS (Overrides)
 
@@ -225,11 +203,6 @@ Click Save
 // Turn  on debugger to verify | neodigmOpt.N55_DEBUG_lOG = true 
 let neodigmOptCustom = {  neodigmWWInterval:true }
 </script>
-```
-
-## The Long Tap function allows for an Enchanted CTA button to execute logic when it has been clicked or tapped for a longer period of time (about 3.4 seconds). This allows a single button to perform two actions, one when clicked, and another, more advanced function when long tapped.
-```
-if( neodigmEnchantedCTA ) neodigmEnchantedCTA.setOnLongTap( function(){ alert("Advanced Feature"); }, "js-open-pup--cta")
 ```
 
 ## The ActIcon component (Action Icon) is a simple round icon that may be themed, disabled, and supports light / dark mode. They are useful for quick actions such as CRUD (Create, Read, Update, Delete) or page navigation (First, Next, Previous, Last). The experience is made discoverable when used in conjunction with tooltips (tulips).
@@ -363,6 +336,46 @@ neodigmSodaPop.setOnAfterOpen( function(){
         if( elFB ) elFB.textContent = neodigmSodaPop.tsOpenText
     }, 1000)                
 })
+```
+
+## Neodigm Enchanted CTA (Buttons)
+
+```diff
+__________ ____ _________________________________    _______    _________
+\______   \    |   \__    ___/\__    ___/\_____  \   \      \  /   _____/
+ |    |  _/    |   / |    |     |    |    /   |   \  /   |   \ \_____  \ 
+ |    |   \    |  /  |    |     |    |   /    |    \/    |    \/        \
+ |______  /______/   |____|     |____|   \_______  /\____|__  /_______  /
+        \/                                       \/         \/        \/ 
+
+! The Neodigm Enhanced Call To Action Buttons command attention and have a mind of their own. They drive conversions with ambient and interactive animation.
+```
+
+## Add a Material Design icon (neodigm-icon) to an Enchanted CTA instance
+
+```
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,300,0,0" />
+```
+
+## When an Enchanted CTA button has a theme of disabled:
+
+- It will appear gray
+- It will not display a mouse pointer
+- It will not fire hover animation
+- It will not fire ambient animation
+- It will not be touchable (exclude ambient animation)
+- It will not fire hover or click audio
+- It will not fire a declarative Soda Pop (Popup)
+- It will not fire a declarative Toast
+- It will not fire a Tulip (Tooltip)
+- It will not Flash a theme
+- It will not fire a Poptart (Popover)
+
+However, it will participate in the roundRobin theme change.
+
+## The Long Tap function allows for an Enchanted CTA button to execute logic when it has been clicked or tapped for a longer period of time (about 3.4 seconds). This allows a single button to perform two actions, one when clicked, and another, more advanced function when long tapped.
+```
+if( neodigmEnchantedCTA ) neodigmEnchantedCTA.setOnLongTap( function(){ alert("Advanced Feature"); }, "js-open-pup--cta")
 ```
 
 ## Neodigm Toast Component
