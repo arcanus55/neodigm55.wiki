@@ -15,49 +15,6 @@
 if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
 ```
 
-## Basic Carousel template with declarative navigation and named pages
-
-```
- <neodigm-carousel id="js-carousel-inpup">
-    <section>
-        <section data-n55-carousel-page-name="PageOne">
-            <h6>Page Tab Region 1</h6>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 2.4}'>2.4</a>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
-        </section>
-        <section data-n55-carousel-page-name="PageTwo">
-            <h6>Page Tab Region 2</h6>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
-        </section>
-        <section data-n55-carousel-page-name="PageThree">
-            <h6>Page Tab Region 3</h6>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 1}'>2</a>
-            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
-        </section>    
-    </section>
- </neodigm-carousel>
-```
-
-## Neodigm Carousel life-cycle event(s) On After Nav: This event will fire your callback function when ANY Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a PARTICULAR page.
-
-```
-/*
-More than one function can fire when a page is presented (3 max), in this case they will fire in the order of specificity, meaning the function assigned a page number will first, then the function assigned at the Carousel level, then the function assigned to all Carousel instances.
-*/
-// This function will execute whenever Page 2 of the Carousel with the id of "js-carousel-inpup" is presented.
-neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav Page 2', 'warning');},'js-carousel-inpup', 2 )
-
-// This function will execute whenever ANY PAGE of the Carousel with the id of "js-carousel-inpup" is presented.
-neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav Any Page', 'warning');},'js-carousel-inpup' )
-
-// This function will execute whenever ANY PAGE of ANY Carousel is presented.
-neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav All Pages', 'warning');} )
-
-```
-
 ## Animate Global theme change in a Round Robin fashion with JavaScript (emphasis visual effect). Note: Does not fire on GHOST or DISABLED themed components.
 
 ```
@@ -383,6 +340,62 @@ setTimeout(function(){
 
 ```
 if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
+```
+
+## Neodigm Carousel Component
+
+```diff
+_________     _____ __________ ________   ____ ___  ____________________.____     
+\_   ___ \   /  _  \\______   \\_____  \ |    |   \/   _____/\_   _____/|    |    
+/    \  \/  /  /_\  \|       _/ /   |   \|    |   /\_____  \  |    __)_ |    |    
+\     \____/    |    \    |   \/    |    \    |  / /        \ |        \|    |___ 
+ \______  /\____|__  /____|_  /\_______  /______/ /_______  //_______  /|_______ \
+        \/         \/       \/         \/                 \/         \/         \/
+
+! Neodigm Carousel is a smooth horizontal content discovery experience. Animated content pages slide into view from the left or right.
+```
+
+## Basic Carousel template with declarative navigation and named pages
+
+```
+ <neodigm-carousel id="js-carousel-inpup">
+    <section>
+        <section data-n55-carousel-page-name="PageOne">
+            <h6>Page Tab Region 1</h6>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 2.4}'>2.4</a>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
+        </section>
+        <section data-n55-carousel-page-name="PageTwo">
+            <h6>Page Tab Region 2</h6>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
+        </section>
+        <section data-n55-carousel-page-name="PageThree">
+            <h6>Page Tab Region 3</h6>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "next"}'>next</a>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": 1}'>2</a>
+            <a data-n55-carousel-nav='{"id": "js-carousel-inpup", "nav": "prev"}'>prev</a>
+        </section>    
+    </section>
+ </neodigm-carousel>
+```
+
+## Neodigm Carousel life-cycle event(s) On After Nav: This event will fire your callback function when ANY Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a PARTICULAR page.
+
+```
+/*
+More than one function can fire when a page is presented (3 max), in this case they will fire in the order of specificity, meaning the function assigned a page number will first, then the function assigned at the Carousel level, then the function assigned to all Carousel instances.
+*/
+// This function will execute whenever Page 2 of the Carousel with the id of "js-carousel-inpup" is presented.
+neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav Page 2', 'warning');},'js-carousel-inpup', 2 )
+
+// This function will execute whenever ANY PAGE of the Carousel with the id of "js-carousel-inpup" is presented.
+neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav Any Page', 'warning');},'js-carousel-inpup' )
+
+// This function will execute whenever ANY PAGE of ANY Carousel is presented.
+neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav All Pages', 'warning');} )
+
 ```
 
 ## Neodigm Poptart Component (Popover)
