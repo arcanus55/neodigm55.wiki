@@ -65,6 +65,12 @@ neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-
 ! The Neodigm SodaPop Component (Popup) stays fixed when the page scrolls. It stays focused because the background is blurred. It sizes automatically to fit your content.
 ```
 
+| Attribute | Options | JavaScript | Comment |
+|-----------|---------|------------|---------|
+| data-n55-sodapop-modal | true \| false | NA | A modal dialog popup cannot be closed until the neodigmSodaPop.close() function is called. |
+| data-n55-sodapop-size | small \| medium \| large | NA ||
+| data-n55-sodapop-fullscreen | true \| false | NA |When this popup is opened the browser will become full-screen.|
+
 ## Open a new Popup with JavaScript
 
 ```
