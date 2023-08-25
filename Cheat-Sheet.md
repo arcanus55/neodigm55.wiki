@@ -21,30 +21,6 @@ if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume
   </a>
 </p>
 
-## Load Neodigm 55 into a WordPress site
-
-```
-add_action( 'wp_enqueue_scripts', 'my_neodigm55_assets' );
-function my_neodigm55_assets() {
-    wp_enqueue_style( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.css' , __FILE__ ) );
-    wp_enqueue_script( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.js' , __FILE__ ) );
-}
-```
-
-## Load Neodigm 55 into a Shopify Store
-
-```
-Navigate to: Online Store > Themes > [ ... ] > Edit Code
-Left Nav: theme.liquid
-Paste the following lines in the document head:
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.css"></link>
-<script src="https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.js"></script>
-<!-- (c) 2023 🗝️ www.theScottKrause.com -->
-
-Click Save
-```
-
 ## Improve performance by overloading the setTimeout and setInterval with a multi-threaded implementation. This improves tasks that rely on the JS timer even while the tab no longer has the focus.
 
 ```
@@ -360,18 +336,6 @@ The On Before Open event must return `true` to perform the open. The On Close ev
 ! The Neodigm Utilities are powerfull tools to augment the UX and make your life easier.
 ```
 
-## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
-
-Configure Google Tag Manager events / variables for the following dataLayer tags:
-
-* N55_GTM_DL_CARSL: "n55_gtm_dl_carsl"
-* N55_GTM_DL_CTA: "n55_gtm_dl_cta"
-* N55_GTM_DL_KPI: "n55_gtm_dl_kpi"
-* N55_GTM_DL_POP_CLOSE: "n55_gtm_dl_pop_close"
-* N55_GTM_DL_POP_OPEN: "n55_gtm_dl_pop_open"
-* N55_GTM_DL_POPTRT: "n55_gtm_dl_poptrt"
-* N55_GTM_DL_TOAST: "n55_gtm_dl_toast"
-
 ## Play either an opening and closing sound when any Summary / Detail is toggled
 
 ```
@@ -396,31 +360,6 @@ data-n55-enchanted-cta-shape-off="true" data-n55-enchanted-cta-hover-an="true"
 data-n55-enchanted-cta-size="medium" data-n55-theme="night"
 ><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Back</span><span><neodigm-icon class="material-symbols-outlined">navigate_before</neodigm-icon> Previous Page</span>
 </a>
-```
-
-## Add a Powered by Neodigm 55 button to advocate websites.
-
-```
-	<a id="js-powered-by--sm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
-	target="_blank" rel="noopener" tabindex="0" aria-haspopup="true"
-	data-n55-enchanted-cta-hover-an="true"
-	data-n55-enchanted-cta
-	data-n55-enchanted-cta-ambient="emit"
-	data-n55-enchanted-cta-dont-touch="true"
-	data-n55-enchanted-cta-shape-off="false"
-	data-n55-enchanted-cta-size="medium"
-	data-n55-flash-theme="marcom"
-	data-n55-theme="ghost"
-	data-n55-toast="Powered by ✨ Neodigm 55"
-	data-n55-wired4sound-click="7"
-	><span data-n55-wired4sound-mouseover="3">Powered by ✨ Neodigm 55</span>
-	<span>
-	    <neodigm-marquee data-n55-marquee-text=" Neodigm 55 is different.  It's an eclectic UX micro-library.  The lightweight components come together in a unique way that makes your website playful, fun, and bounce-proof.  Because it’s so easy to get started it is the perfect solution for quick landing pages, business accelerators, and event sites.  Enhanced CTA Buttons command attention and have a mind of their own.  They drive conversions with ambient and interactive animation.  Neodigm Toast is a super convenient way to show a quick message without disrupting the user’s flow.  It just pops from the bottom of the screen, displays a message, and then animates off.  Parallax scrolling is a web design technique in which the website background remains fixed while the foreground moves.  This results in a 3D effect as visitors scroll down the site, adding a sense of depth and creating a more immersive browsing experience.  Neodigm 55 is a small, fast, batteries included, HTML first, low code, responsive, analytics friendly, opinionated, accessible, tweaked to oblivion, future-proof, business accelerating, UX solution.  "
-	    data-n55-flash-theme="party"
-	    data-n55-wired4sound-click="5" data-n55-wired4sound-mouseover="3"
-	    data-n55-marquee-size="small" data-n55-marquee-direction="false"><pre data-n55-theme="ghost"></pre></neodigm-marquee>
-	</span>
-	</a>
 ```
 
 ## Customize White Labeled CSS (Overrides)
@@ -450,6 +389,80 @@ neodigm-kpi[data-n55-theme='secondary'] { background: radial-gradient(circle, #9
 <script> // Turn off console version logging and turn down volume
 let neodigmOptCustom = { CONSOLE_LOG_VER:false, W4S_VOLUME: .016 }
 </script>
+```
+
+## Neodigm Integration
+
+```diff
+.___ _____________________________ __________________    ________________.___________    _______   
+|   |\      \__    ___/\_   _____//  _____/\______   \  /  _  \__    ___/|   \_____  \   \      \  
+|   |/   |   \|    |    |    __)_/   \  ___ |       _/ /  /_\  \|    |   |   |/   |   \  /   |   \ 
+|   /    |    \    |    |        \    \_\  \|    |   \/    |    \    |   |   /    |    \/    |    \
+|___\____|__  /____|   /_______  /\______  /|____|_  /\____|__  /____|   |___\_______  /\____|__  /
+            \/                 \/        \/        \/         \/                     \/         \/ 
+
+! The Neodigm Integration - Add Neodigm 55 to your favorite web platform.
+```
+
+## Load Neodigm 55 into a WordPress site
+
+```
+add_action( 'wp_enqueue_scripts', 'my_neodigm55_assets' );
+function my_neodigm55_assets() {
+    wp_enqueue_style( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.css' , __FILE__ ) );
+    wp_enqueue_script( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.js' , __FILE__ ) );
+}
+```
+
+## Load Neodigm 55 into a Shopify Store
+
+```
+Navigate to: Online Store > Themes > [ ... ] > Edit Code
+Left Nav: theme.liquid
+Paste the following lines in the document head:
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.css"></link>
+<script src="https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.js"></script>
+<!-- (c) 2023 🗝️ www.theScottKrause.com -->
+
+Click Save
+```
+
+## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
+
+Configure Google Tag Manager events / variables for the following dataLayer tags:
+
+* N55_GTM_DL_CARSL: "n55_gtm_dl_carsl"
+* N55_GTM_DL_CTA: "n55_gtm_dl_cta"
+* N55_GTM_DL_KPI: "n55_gtm_dl_kpi"
+* N55_GTM_DL_POP_CLOSE: "n55_gtm_dl_pop_close"
+* N55_GTM_DL_POP_OPEN: "n55_gtm_dl_pop_open"
+* N55_GTM_DL_POPTRT: "n55_gtm_dl_poptrt"
+* N55_GTM_DL_TOAST: "n55_gtm_dl_toast"
+
+## Add a Powered by Neodigm 55 button to advocate websites.
+
+```
+	<a id="js-powered-by--sm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
+	target="_blank" rel="noopener" tabindex="0" aria-haspopup="true"
+	data-n55-enchanted-cta-hover-an="true"
+	data-n55-enchanted-cta
+	data-n55-enchanted-cta-ambient="emit"
+	data-n55-enchanted-cta-dont-touch="true"
+	data-n55-enchanted-cta-shape-off="false"
+	data-n55-enchanted-cta-size="medium"
+	data-n55-flash-theme="marcom"
+	data-n55-theme="ghost"
+	data-n55-toast="Powered by ✨ Neodigm 55"
+	data-n55-wired4sound-click="7"
+	><span data-n55-wired4sound-mouseover="3">Powered by ✨ Neodigm 55</span>
+	<span>
+	    <neodigm-marquee data-n55-marquee-text=" Neodigm 55 is different.  It's an eclectic UX micro-library.  The lightweight components come together in a unique way that makes your website playful, fun, and bounce-proof.  Because it’s so easy to get started it is the perfect solution for quick landing pages, business accelerators, and event sites.  Enhanced CTA Buttons command attention and have a mind of their own.  They drive conversions with ambient and interactive animation.  Neodigm Toast is a super convenient way to show a quick message without disrupting the user’s flow.  It just pops from the bottom of the screen, displays a message, and then animates off.  Parallax scrolling is a web design technique in which the website background remains fixed while the foreground moves.  This results in a 3D effect as visitors scroll down the site, adding a sense of depth and creating a more immersive browsing experience.  Neodigm 55 is a small, fast, batteries included, HTML first, low code, responsive, analytics friendly, opinionated, accessible, tweaked to oblivion, future-proof, business accelerating, UX solution.  "
+	    data-n55-flash-theme="party"
+	    data-n55-wired4sound-click="5" data-n55-wired4sound-mouseover="3"
+	    data-n55-marquee-size="small" data-n55-marquee-direction="false"><pre data-n55-theme="ghost"></pre></neodigm-marquee>
+	</span>
+	</a>
 ```
 
 ## Embed a Neodigm Widget on your own website
