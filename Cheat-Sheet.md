@@ -308,7 +308,7 @@ __________           ___________              __
 4. A Poptart can be actuated declaratively or by API ( `autoOpen` ) within ANY viewport 👁️
 5. A Poptart closes upon click/tap outside, escape key, or explicit `neodigmPoptart.close( id )`
 6. A Poptart has life-cycle events ( `setOnBeforeOpen setOnAfterOpen setOnClose` ).
-The On Before Open event must return `true` to perform the open. The On Close event must also return `true` for the Poptart instance to be closed.
+The On Before Open event must return `true` to perform the open, however returning `undefined` will not stop the event. The On Close event must also return `true` for the Poptart instance to be closed.
 7. A Poptart can exist inside a Soda Pop and/or Carousel
 8. A Carousel, Tulip, and Parallax can exist inside a Poptart
 9. A Poptart is X Y Z H (auto Y scroll) W fixed
@@ -322,6 +322,7 @@ The On Before Open event must return `true` to perform the open. The On Close ev
 19. A Poptart will not be visible when printing
 20. A Poptart may render an arrow pointing at its bound component ( `"arrow":true` )👁️
 21. A Poptart z-index is soft coded and configurable ( `N55_ZIND` )
+22. A Poptart supports advanced dismiss logic, such as `"dismiss": "hover-out"` and Cascade (more than one poptart) 👁️
 
 ## Neodigm Utilities
 
