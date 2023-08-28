@@ -323,6 +323,7 @@ The On Before Open event must return `true` to perform the open, however returni
 20. A Poptart may render an arrow pointing at its bound component ( `"arrow":true` )👁️
 21. A Poptart z-index is soft coded and configurable ( `N55_ZIND` )
 22. A Poptart supports advanced dismiss logic, such as `"dismiss": "hover-out"` and Cascade (more than one poptart) 👁️
+23. A Poptart can be shaken (`neodigmPoptart.shake( bSound )`). This will shake all open poptarts, if enabled it will make a sound and vibrate.
 
 ## Neodigm Utilities
 
