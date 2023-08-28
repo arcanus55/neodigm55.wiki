@@ -183,12 +183,6 @@ __________ ____ _________________________________    _______    _________
 ! The Neodigm Enhanced Call To Action Buttons command attention and have a mind of their own. They drive conversions with ambient and interactive animation.
 ```
 
-## Add a Material Design icon (neodigm-icon) to an Enchanted CTA instance
-
-```
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,300,0,0" />
-```
-
 ## When an Enchanted CTA button has a theme of disabled:
 
 - It will appear gray
