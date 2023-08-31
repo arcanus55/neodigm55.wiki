@@ -28,6 +28,7 @@ if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume
 // Turn on Feature Flag
 // Turn  on debugger to verify | neodigmOpt.N55_DEBUG_lOG = true 
 let neodigmOptCustom = {  neodigmWWInterval:true }
+// Verify by neodigmToast.q("If this Toast goes away, it is working", "brand")
 </script>
 ```
 
