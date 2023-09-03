@@ -9,12 +9,6 @@
 
 ***
 
-## Turn up volume, play a sound then turn it back down
-
-```
-if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
-```
-
 <p align="center">
   <a target="_blank" href="https://thescottkrause.com/emerging_tech/neodigm55_ux_library/">
     <img src="https://neodigm.github.io/brand_logo_graphic_design/fantastic/discerning/25.webp" title="Infographics, UX, PWA, Typescript, Svelte, ThreeJS, Vue, and WASM" alt="TypeScript ⚡ WASM ✨ Svelte">
@@ -325,6 +319,25 @@ The On Before Open event must return `true` to perform the open, however returni
 21. A Poptart z-index is soft coded and configurable ( `N55_ZIND` )
 22. A Poptart supports advanced dismiss logic, such as `"dismiss": "hover-out"` and Cascade (more than one poptart) 👁️
 23. A Poptart can be shaken (`neodigmPoptart.shake( bSound )`). This will shake all open poptarts, if enabled it will make a sound and vibrate.
+
+## Neodigm Wired 4 Sound Component ( Generative Audio)
+
+```diff
+   _____   ____ ___________  .___________   
+  /  _  \ |    |   \______ \ |   \_____  \  
+ /  /_\  \|    |   /|    |  \|   |/   |   \ 
+/    |    \    |  / |    `   \   /    |    \
+\____|__  /______/ /_______  /___\_______  /
+        \/                 \/            \/ 
+
+! Generative Audio: A subtle sound can be the unique sensual differentiator that sets your website apart.
+```
+
+## Turn up volume, play a sound then turn it back down
+
+```
+if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
+```
 
 ## Neodigm Utilities
 
