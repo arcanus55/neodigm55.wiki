@@ -418,6 +418,7 @@ neodigmUtils.shake( document.getElementById("MyElement_id") )
 ```
 <script> // Shake a single element without audio / haptic feedback
 neodigmUtils.shake( document.getElementById("MyElement_id"), false )
+// Note: neodigmOpt.EVENT_SOUNDS must be true for audio / vibration.
 </script>
 ```
 
