@@ -407,6 +407,20 @@ let neodigmOptCustom = { CONSOLE_LOG_VER:false, W4S_VOLUME: .016 }
 </script>
 ```
 
+## Shake any Element with optional sound and vibration
+
+```
+<script> // Shake a single element with audio / haptic feedback
+neodigmUtils.shake( document.getElementById("MyElement_id") )
+</script>
+```
+
+```
+<script> // Shake a single element without audio / haptic feedback
+neodigmUtils.shake( document.getElementById("MyElement_id"), false )
+</script>
+```
+
 ## Neodigm Integration
 
 ```diff
