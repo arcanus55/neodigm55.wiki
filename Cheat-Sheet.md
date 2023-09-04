@@ -422,6 +422,21 @@ neodigmUtils.shake( document.getElementById("MyElement_id"), false )
 </script>
 ```
 
+## Animate numbers. The `countTo` utility will increment or decrement numbers in any HTML element. This is good for count downs, or KPI values. It creates the effect that the numbers are changing in real-time.
+
+```
+<a id="js-open-pup--countOn__1000"
+onclick="neodigmUtils.countTo( '.countToTarget', 1000 )"
+</a>
+<h1 class="countToTarget">0</h1>
+```
+
+```
+<script> // Shake a single element WITHOUT audio / haptic feedback
+neodigmUtils.shake( document.getElementById("MyElement_id"), false )
+</script>
+```
+
 ## Neodigm Integration
 
 ```diff
