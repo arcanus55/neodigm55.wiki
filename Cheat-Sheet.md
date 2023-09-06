@@ -284,6 +284,48 @@ neodigmCarousel.setOnAfterNav( function(){neodigmToast.q('n55 Caro OnAfterNav Al
 
 ```
 
+## Neodigm Carousel - Create a page level keyboard trap that prevents the user from tabbing outside the page (carousel panel).
+
+```
+/*
+Implement life-cycle events to execute the `doKeyFocusTrap` function.
+*/
+neodigmCarousel.setOnAfterNav( ( sId, nPg )=>{
+    switch( nPg ){
+        case 1:  //  email
+           doKeyFocusTrap("[data-n55-carousel-page-name='email']")
+        break;
+    }
+} )
+
+function doKeyFocusTrap( sQry ) {
+    let elPanel = document.querySelector( sQry )
+    if( elPanel ){
+        if( elPanel.hasN55Trap ) return
+        elPanel.hasN55Trap = true
+        let aFocus =  elPanel.querySelectorAll('a[href]:not([disabled]), button:not([disabled]), textarea:not([disabled]), input[type="text"]:not([disabled]), input[type="radio"]:not([disabled]), input[type="checkbox"]:not([disabled]), select:not([disabled])')
+        let elFocusFirst = aFocus[0], elFocusLast = aFocus[aFocus.length - 1]
+
+        elPanel.addEventListener('keydown', ( ev )=>{
+            if( ev.key != "Tab" ) return
+
+            if( ev.shiftKey ){
+                if(document.activeElement === elFocusFirst) {
+                    elFocusLast.focus()
+                    ev.preventDefault()
+                }
+            }else{
+                if(document.activeElement === elFocusLast) {
+                    elFocusFirst.focus()
+                    ev.preventDefault()
+                }
+            }
+        } )
+    }
+}
+
+```
+
 ## Neodigm Poptart Component (Popover)
 
 ```diff
