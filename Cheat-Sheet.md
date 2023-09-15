@@ -486,14 +486,14 @@ onclick="neodigmUtils.countTo( '.countToTarget', 1000 )"
 ! The Neodigm Integration - Add Neodigm 55 to your favorite web platform.
 ```
 
-## Load Neodigm 55 into a WordPress site
+## Load Neodigm 55 into a WordPress / Elementor site
 
 ```
-add_action( 'wp_enqueue_scripts', 'my_neodigm55_assets' );
 function my_neodigm55_assets() {
-    wp_enqueue_style( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.css' , __FILE__ ) );
-    wp_enqueue_script( 'custom-gallery', plugins_url( 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v2_5.min.js' , __FILE__ ) );
+    wp_enqueue_style( 'style-name', 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v3_0.min.css' );
+    wp_enqueue_script( 'script-name', 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v3_0.min.js', array(), '3.0.0', true );
 }
+add_action( 'wp_enqueue_scripts', 'my_neodigm55_assets' );
 ```
 
 ## Load Neodigm 55 into a Shopify Store
