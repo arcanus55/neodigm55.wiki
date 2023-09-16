@@ -486,8 +486,8 @@ onclick="neodigmUtils.countTo( '.countToTarget', 1000 )"
 ! The Neodigm Integration - Add Neodigm 55 to your favorite web platform.
 ```
 
-## Load Neodigm 55 into a WordPress / Elementor site
-
+## Load Neodigm 55 into a WordPress / Elementor site (functions.php)
+Pro-tip: You can add Soda Pop templates to the Elementor HTML component.
 ```
 function my_neodigm55_assets() {
     wp_enqueue_style( 'style-name', 'https://cdn.jsdelivr.net/gh/arcanus55/neodigm55@gh-pages/dist/neodigm55_v3_0.min.css' );
