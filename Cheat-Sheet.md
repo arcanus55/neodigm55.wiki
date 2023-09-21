@@ -185,7 +185,7 @@ __________ ____ _________________________________    _______    _________
 - It will not fire hover animation
 - It will not fire ambient animation
 - It will not be touchable (exclude ambient animation)
-- It will not fire hover or click audio
+- It will not fire hover or click audio / vibrate
 - It will not fire a declarative Soda Pop (Popup)
 - It will not fire a declarative Toast
 - It will not fire a Tulip (Tooltip)
