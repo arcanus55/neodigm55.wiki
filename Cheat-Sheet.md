@@ -476,7 +476,7 @@ onclick="neodigmUtils.countTo( '.countToTarget', 1000 )"
 ## Type On Progressive Text Effect - Appears as if the text is being typed onto the webpage letter by letter.
 
 ```
-neodigmUtils.typeOn({"q1st":"#MyH2", "msg":"Hi|How are you?|Well, I hope.", "mode":"random|loop","uniqueDelay":176})
+neodigmUtils.typeOn({"q1st":"#MyH2", "msg":"Hi|How are you?|Well, I hope.", "mode":"RANDOM|LOOP","uniqueDelay":176})
 ```
 
 ## Neodigm Integration
