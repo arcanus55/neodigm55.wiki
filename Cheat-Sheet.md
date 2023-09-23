@@ -473,6 +473,12 @@ onclick="neodigmUtils.countTo( '.countToTarget', 1000 )"
 <h1 class="countToTarget">0</h1>
 ```
 
+## Type On Progressive Text Effect - Appears as if the text is being typed onto the webpage letter by letter.
+
+```
+neodigmUtils.typeOn({"q1st":"#MyH2", "msg":"Hi|How are you?|Well, I hope.", "mode":"random|loop","uniqueDelay":176})
+```
+
 ## Neodigm Integration
 
 ```diff
@@ -508,12 +514,6 @@ Paste the following lines in the document head:
 <!-- (c) 2023 🗝️ www.theScottKrause.com -->
 
 Click Save
-```
-
-## Type On Progressive Text Effect - Appears as if the text is being typed onto the webpage letter by letter.
-
-```
-neodigmUtils.typeOn({"q1st":"#MyH2", "msg":"Hi|How are you?|Well, I hope.", "mode":"random|loop","uniqueDelay":176})
 ```
 
 ## Fire a Adobe Analytics or Google Analytics event when a Popup is opened or a Call to Action button is engaged
