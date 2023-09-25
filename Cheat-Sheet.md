@@ -532,7 +532,7 @@ Configure Google Tag Manager events / variables for the following dataLayer tags
 ## Add a Powered by Neodigm 55 button to advocate websites.
 
 ```
-<nav style="text-aligh: center;">
+<nav style="text-align: center;">
 	<a id="js-powered-by--sm" href="https://www.theScottKrause.com/emerging_tech/neodigm55_ux_library/?poweredby=Neodigm55"
 	target="_blank" rel="noopener" tabindex="0" aria-haspopup="true"
 	data-n55-enchanted-cta-hover-an="true"
