@@ -381,6 +381,12 @@ The On Before Open event must return `true` to perform the open, however returni
 if( neodigmWired4Sound ) neodigmWired4Sound.setVolume( .1 ).sound( 7 ).setVolume( .018 )
 ```
 
+## Play a random sound - Plays one of possible two sounds.
+
+```
+if( neodigmWired4Sound ) neodigmWired4Sound.sound( [4, 5][ neodigmUtils.f02x(2) ] )
+```
+
 ## Neodigm Utilities
 
 ```diff
