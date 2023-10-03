@@ -4,8 +4,9 @@
 
 > Neodigm 55 Demo Apps - See it in Action
 
-(Demo Marketing Dashboard)[https://arcanus55.github.io/neodigm55/demo/neodigm55_demo_martech_dashboard.html]
-(Demo Pet Supplies eCommerce SPA)[https://arcanus55.github.io/neodigm55/demo/neodigm55_demo_ecom_spa.html]
+[Demo Marketing Dashboard](https://arcanus55.github.io/neodigm55/demo/neodigm55_demo_martech_dashboard.html)
+
+[Demo Pet Supplies eCommerce SPA](https://arcanus55.github.io/neodigm55/demo/neodigm55_demo_ecom_spa.html)
 
 > The [Attributes API Documentation](https://github.com/arcanus55/neodigm55/wiki/Neodigm-55-Declarative-Attributes-API) describes all the HTML attributes and their equivalent JavaScript methods.
 
