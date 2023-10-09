@@ -474,7 +474,7 @@ neodigmUtils.shake( "#MyElement_id", false )
 
 ```
 <a id="js-open-pup--countOn__1000"
-onclick="neodigmUtils.countTo( '.countToTarget', 1000 )"
+onclick="neodigmUtils.countTo( '.countToTarget', 1000, MY_UNIQUE_INTERVAL )"
 </a>
 <h1 class="countToTarget">0</h1>
 ```
