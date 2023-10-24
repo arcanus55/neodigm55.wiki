@@ -561,6 +561,41 @@ Configure Google Tag Manager events / variables for the following dataLayer tags
 	</a>
 </nav>
 ```
+## User Export to JSON filtered contents of a data table (Neodigm Picnic). The timestamped JSON file will be downloaded into the end user's download folder.
+
+```
+const downloadPicnic = ( sId )=>{  //  Gen and download as Blob, a filter-aware JSON of Picnic data source
+    //  Because we capture hidden row cols, the header may not contain all cols.
+    let nRetTotal = 0
+    let elPicn = document.getElementById( sId )
+    if( elPicn ){
+        let aOut = [], aRow = [], aCell = []
+        aOut[0] = []
+        elPicn.querySelectorAll( "header > div" ).forEach( ( elDiv )=>{
+            aOut[0].push( elDiv.textContent )
+        })
+        elPicn.querySelectorAll( "output > article > section" ).forEach( ( elSctn )=>{
+            if( !elSctn.classList.contains("h-filter-not-found") ){
+                aCell = []
+                elSctn.querySelectorAll( "div, aside" ).forEach( ( elCell )=>{
+                    aCell.push( elCell.textContent )
+                })
+                aOut.push( aCell )
+                nRetTotal++
+            }
+        })
+        let blOut = new Blob([ JSON.stringify( aOut ) ], { type: "text/csv;charset=utf-8;" });
+        elDLoad = document.createElement("a");
+        elDLoad.setAttribute("href", URL.createObjectURL( blOut ));
+        elDLoad.setAttribute("download", "data_table_" + new Date().getTime() + ".json" );
+        elDLoad.style.visibility = 'hidden';
+        document.body.appendChild( elDLoad );
+        elDLoad.click();
+        document.body.removeChild( elDLoad );
+    }
+    return nRetTotal
+}
+```
 
 ## Embed a Neodigm Widget on your own website
 
