@@ -597,6 +597,11 @@ const downloadPicnic = ( sId )=>{  //  Gen and download as Blob, a filter-aware 
 }
 ```
 
+```
+Usage:
+onClick="neodigmToast.q('Exported to JSON|' + downloadPicnic( 'js-picn__MyTable--id' ), 'brand')"
+```
+
 ## Embed a Neodigm Widget on your own website
 
 ```
