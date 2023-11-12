@@ -447,6 +447,10 @@ neodigm-kpi[data-n55-theme='brand'] { background: radial-gradient(circle, #005f8
 [data-n55-enchanted-cta][data-n55-theme='secondary'] { background: linear-gradient(#91C540ff, #81B530ff) !important; }
 neodigm-kpi[data-n55-theme='secondary'] { background: radial-gradient(circle, #91C540ff 0%, #91C540ff 100%) !important; }
 [data-n55-select][data-n55-theme='secondary']     { border-color: #91C540ff !important; color: #005f88 !important; }
+
+/* Soda Pop X vector fill */
+neodigm-sodapop-scrim-close > svg { fill: var( --neodigm-theme-brand-alt ); }
+
 ```
 
 ## Customize Library Options (Overrides)
