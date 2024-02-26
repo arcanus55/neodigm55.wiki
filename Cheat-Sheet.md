@@ -328,6 +328,24 @@ function doKeyFocusTrap( sQry ) {
 
 ```
 
+## Neodigm Carousel - Resize all Carousels when the browser is resized or changes orientation.
+
+```
+window.addEventListener( "resize", ( ev ) =>{
+    const NUNIQUE = 301
+    window.requestAnimationFrame(() => {
+        neodigmMetronome.subscribe( ()=>{  //  Debounce Carousels
+            neodigmMetronome.unsubscribe( NUNIQUE )
+            if( neodigmCarousel ){
+                [ ... document.querySelectorAll( "neodigm-carousel" )].forEach( ( elC )=>{
+                    neodigmCarousel.init().nav({'id': elC.id , 'nav': 'resize'}, false )  //  reset caro (no callbacks)
+                } )
+            }
+        }, NUNIQUE )
+    })
+});
+```
+
 ## Neodigm Poptart Component (Popover)
 
 ```diff
