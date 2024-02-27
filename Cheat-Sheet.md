@@ -640,3 +640,25 @@ with the id of widget that you want to embed.
 
 <neodigm-widget data-n55-widget-id="compress_json"></neodigm-widget>
 ```
+
+## Embed Neodigm 55 into a Vite / Vue project
+
+```
+export default defineConfig({
+  plugins: [
+    vue({
+      template: {
+        compilerOptions: {
+          isCustomElement: (tag) => ['neodigm-template', 'neodigm-acticon','neodigm-icon'].includes(tag),
+        }
+      }
+    }),
+    vueJsx(),
+  ],
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url))
+    }
+  }
+})
+```
