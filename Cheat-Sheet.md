@@ -230,6 +230,14 @@ setTimeout(function(){
 if( neodigmToast.getQ().length == 0 ) neodigmToast.q("empty")
 ```
 
+## Change the duration that Toast message are displayed. This change effects every Toast in the current session. The Progress Bar is not effected. Allow a Q call to change the session level duration (default 5200) to any numeric value (in microseconds).
+
+```
+neodigmToast.q("This message will stay on the screen for 16 seconds", "brand", 16000)
+neodigmToast.q("This message will also stay on the screen for 16 seconds", "brand")
+neodigmToast.q("This message will stay on the screen for 5.2 seconds (default)", "brand", 5200)
+```
+
 ## Neodigm Carousel Component
 
 ```diff
