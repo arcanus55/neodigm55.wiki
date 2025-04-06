@@ -524,6 +524,14 @@ Supports buth Click and Hover attributes: data-n55-typeon-click and data-n55-typ
 
 ```
 
+## Pulse Effect - Create a text effect wherein the background is an infinite animated gradient. The background colors are those available in the themes collection. This effect participates in the Round Robin temporal color change.
+
+```
+<p data-n55-theme-pulse="brand" style="font-size: 56px;"
+onClick="neodigmUtils.robinTheme('party')">This is text</p>
+
+```
+
 ## Neodigm Integration
 
 ```diff
