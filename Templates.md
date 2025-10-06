@@ -8,9 +8,7 @@ aria-haspopup="true">Try Me</button>`
 
 `<template id="myPopup_id" data-n55-sodapop-modal="false" 
 data-n55-sodapop-size="small" data-n55-sodapop-fullscreen="false">
-
 YOUR CONTENT HERE
-
 </template>`
 
 
