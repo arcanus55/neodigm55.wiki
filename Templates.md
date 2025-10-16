@@ -1,4 +1,4 @@
-Neodigm SodaPop Component (Popup)## 
+##Neodigm SodaPop Component (Popup)## 
 
 `<button data-n55-sodapop-id="myPopup_id"
 aria-haspopup="true">Try Me</button>`
@@ -11,7 +11,7 @@ data-n55-sodapop-size="small" data-n55-sodapop-fullscreen="false">
 YOUR CONTENT HERE
 </template>`
 
-Neodigm Picnic (Table Component)##
+##Neodigm Picnic (Table Component)##
 
 data-n55-size="small"
 data-n55-theme='["brand", "warning"]'
