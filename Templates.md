@@ -29,10 +29,14 @@ LIFE CYCLE
 onRowClick( fCB, [sId] )
 
 onRowHover( fCB, [sId], [nDx|] )
+
 onColHover( fCB, [sId], [nDx | sName] )
+
 onColClick( fCB, [sId], [nDx | sName] )
+
 onColSort( fCB, [sId], [nDx | sName] )
-onScrollEnd( fCB, [sId], [nDx | sName] ). //. Lazy Load
+
+onScrollEnd( fCB, [sId], [nDx | sName] )  //  Lazy Load
 
 Header row is static, captions are derived from cols>name
 
