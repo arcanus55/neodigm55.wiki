@@ -80,6 +80,34 @@ neodigmSodaPop.autoOpen('myPopup_id')
 neodigmSodaPop.close()
 ```
 
+## Popup Life Cycle Callbacks
+
+```
+  if (typeof neodigmSodaPop !== 'undefined') {
+    // Small delay to ensure DOM is ready
+    setTimeout(() => {
+      neodigmSodaPop.setOnBeforeOpen(() => {
+        console.log('SodaPop opening...')
+        return true
+      }, 'my-pop-id')
+      .setOnAfterOpen(() => {
+        console.log('SodaPop opened')
+        return true
+      }, 'my-pop-id')
+      .setOnClose(() => {
+        console.log('SodaPop closed')
+        return true
+      }, 'my-pop-id')
+
+      // Open the popup
+      console.log('Calling neodigmSodaPop.autoOpen...')
+      neodigmSodaPop.autoOpen('my-pop-id')
+    }, 50)
+  } else {
+    console.error('❌ neodigmSodaPop not available')
+  }
+```
+
 ## Shake the current Popup with JavaScript
 
 ```
