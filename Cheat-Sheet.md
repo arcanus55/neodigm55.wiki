@@ -41,7 +41,7 @@ data-n55-tulip='{"msg":"Advanced Config","mrq":false,"tmpt":"","theme":"brand","
 onclick="neodigmTulip.autoOpen('#js-tulip__auto--target')"
 ```
 ```
-// Life Cycle Callback (optional ID specification)
+// Lifecycle Callback (optional ID specification)
 neodigmTulip.setOnBeforeOpen( function(sMsg){ console.log(" | " + sMsg); }, "js-tulip__auto--target" )
 ```
 
@@ -80,7 +80,7 @@ neodigmSodaPop.autoOpen('myPopup_id')
 neodigmSodaPop.close()
 ```
 
-## Popup Life Cycle Callbacks
+## Popup Lifecycle Callbacks
 
 ```
   if (typeof neodigmSodaPop !== 'undefined') {
@@ -305,7 +305,7 @@ _________     _____ __________ ________   ____ ___  ____________________.____
  </neodigm-carousel>
 ```
 
-## Neodigm Carousel life-cycle event(s) On After Nav: This event will fire your callback function when ANY Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a PARTICULAR page.
+## Neodigm Carousel lifecycle event(s) On After Nav: This event will fire your callback function when ANY Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a new page, and/or when a PARTICULAR Carousel instance navigates to a PARTICULAR page.
 
 ```
 /*
@@ -329,7 +329,7 @@ neodigmCarousel.setOnAfterNav( function( sId, sPg, sNm ){neodigmToast.q('n55 Car
 
 ```
 /*
-Implement life-cycle events to execute the `doKeyFocusTrap` function.
+Implement lifecycle events to execute the `doKeyFocusTrap` function.
 */
 neodigmCarousel.setOnAfterNav( ( sId, nPg )=>{
     switch( nPg ){
@@ -403,7 +403,7 @@ __________           ___________              __
 3. A Poptart is never modal
 4. A Poptart can be actuated declaratively or by API ( `autoOpen` ) within ANY viewport 👁️
 5. A Poptart closes upon click/tap outside, escape key, or explicit `neodigmPoptart.close( id )`
-6. A Poptart has life-cycle events ( `setOnBeforeOpen setOnAfterOpen setOnClose` ).
+6. A Poptart has lifecycle events ( `setOnBeforeOpen setOnAfterOpen setOnClose` ).
 The On Before Open event must return `true` to perform the open, however returning `undefined` will not stop the event. The On Close event must also return `true` for the Poptart instance to be closed.
 7. A Poptart can exist inside a Soda Pop and/or Carousel
 8. A Carousel, Tulip, and Parallax can exist inside a Poptart
