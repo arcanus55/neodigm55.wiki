@@ -214,7 +214,7 @@ neodigmSodaPop.setOnAfterOpen( function(){
 &lt;/neodigm-marquee&gt;
 </code></pre><h3 style="color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(24, 24, 24); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Marker Reference Table</h3>
 | Color | Start Entity | End Entity | Start (JS) | End (JS) |
-|-------|--------------|------------|------------|----------|
+| --- | --- | --- | --- | --- |
 | **brand** | `&#x200B;` | `&#x200C;` | `\u200B` | `\u200C` |
 | **primary** | `&#x200D;` | `&#x200E;` | `\u200D` | `\u200E` |
 | **danger** | `&#xFEFF;` | `&#x2060;` | `\uFEFF` | `\u2060` |
