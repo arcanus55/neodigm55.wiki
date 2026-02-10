@@ -213,20 +213,20 @@ neodigmSodaPop.setOnAfterOpen( function(){
   &lt;pre&gt;&lt;/pre&gt;
 &lt;/neodigm-marquee&gt;
 </code></pre><h3 style="color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(24, 24, 24); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Marker Reference Table</h3>
-Color | Start Entity | End Entity | Start (JS) | End (JS)
--- | -- | -- | -- | --
-brand | &#x200B; | &#x200C; | \u200B | \u200C
-primary | &#x200D; | &#x200E; | \u200D | \u200E
-danger | &#xFEFF; | &#x2060; | \uFEFF | \u2060
-secondary | &#x2061; | &#x2062; | \u2061 | \u2062
-success | &#x2063; | &#x2064; | \u2063 | \u2064
-warning | &#x206A; | &#x206B; | \u206A | \u206B
-info | &#x206C; | &#x206D; | \u206C | \u206D
-night | &#x206E; | &#x206F; | \u206E | \u206F
-marcom | &#x180E; | &#x17B4; | \u180E | \u17B4
-party | &#x17B5; | &#x2028; | \u17B5 | \u2028
-ghost | &#x2029; | &#x202A; | \u2029 | \u202A
-disabled | &#x202B; | &#x202C; | \u202B | \u202C
+| Color | Start Entity | End Entity | Start (JS) | End (JS) |
+|-------|--------------|------------|------------|----------|
+| **brand** | `&#x200B;` | `&#x200C;` | `\u200B` | `\u200C` |
+| **primary** | `&#x200D;` | `&#x200E;` | `\u200D` | `\u200E` |
+| **danger** | `&#xFEFF;` | `&#x2060;` | `\uFEFF` | `\u2060` |
+| **secondary** | `&#x2061;` | `&#x2062;` | `\u2061` | `\u2062` |
+| **success** | `&#x2063;` | `&#x2064;` | `\u2063` | `\u2064` |
+| **warning** | `&#x206A;` | `&#x206B;` | `\u206A` | `\u206B` |
+| **info** | `&#x206C;` | `&#x206D;` | `\u206C` | `\u206D` |
+| **night** | `&#x206E;` | `&#x206F;` | `\u206E` | `\u206F` |
+| **marcom** | `&#x180E;` | `&#x17B4;` | `\u180E` | `\u17B4` |
+| **party** | `&#x17B5;` | `&#x2028;` | `\u17B5` | `\u2028` |
+| **ghost** | `&#x2029;` | `&#x202A;` | `\u2029` | `\u202A` |
+| **disabled** | `&#x202B;` | `&#x202C;` | `\u202B` | `\u202C` |
 
 <h2 style="color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(24, 24, 24); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">JavaScript Generation</h2><p style="display: inline; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(24, 24, 24); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">When generating marquee text dynamically in JavaScript, use escape sequences:</p><span style="color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(24, 24, 24); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;"></span><pre style="overflow-x: auto; max-width: 100%; white-space: pre; padding: 8px; border-radius: 4px; margin: 8px 0px; box-sizing: border-box; color: rgb(204, 204, 204); font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(24, 24, 24); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code class="language-javascript" style="font-family: Menlo, Monaco, &quot;Courier New&quot;, monospace; color: rgb(208, 208, 208); background-color: rgb(60, 60, 60); padding: 2px 4px; border-radius: 3px; font-size: 12px; word-break: break-word;">const marquee = document.querySelector('neodigm-marquee');
 marquee.dataset.n55MarqueeText = `Normal text \u200Bbrand styled\u200C more \u200Dprimary\u200E text`;
